@@ -22,7 +22,7 @@ Here is a pair of teleporters as an example:
 
 
 ## Baking
-Teleporters need to be backed into your ``WorldSceneDetails`` in order to apply. Open your ``WorldSceneDetails`` Scriptable Object, and click the Rebuild button.
+Teleporters need to be baked into your ``WorldSceneDetails`` in order to apply. Open your ``WorldSceneDetails`` Scriptable Object, and click the Rebuild button.
 
 After the baking is complete, you should see that under "Scene Name" > Teleporters > "Your Teleporter Object's Name", the parameters for your teleporter are now visible.
 
