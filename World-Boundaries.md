@@ -27,7 +27,7 @@ After putting the ``SceneBoundary`` script onto any GameObject (empties with the
 - Origin: This is determined by the object's position.
 
 ### Baking Boundaries
-Boundaries need to be backed into your ``WorldSceneDetails`` in order to apply. Open your ``WorldSceneDetails`` Scriptable Object, and click the ``Rebuild`` button.
+Boundaries need to be baked into your ``WorldSceneDetails`` in order to apply. Open your ``WorldSceneDetails`` Scriptable Object, and click the ``Rebuild`` button.
 
 After the baking is complete, you should see that under "Scene Name" > Boundaries > "Your Boundary Object's Name", the parameters for your boundary are now visible.
 
