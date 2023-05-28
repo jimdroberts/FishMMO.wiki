@@ -86,6 +86,7 @@ You will find 5 scenes:
 Configuring these 3 can be done by editing the ``LoginServer.cfg``, ``WorldServer.cfg``, or ``SceneServer.cfg``.
 
 Login Server:
+
 ![image](https://github.com/jimdroberts/FishMMO/assets/26828397/c01db946-5db7-4045-a929-c2984c4a6f17)
 
 Login does not use the ``RelayAddress`` or ``RelayPort`` options, please leave these as is.
@@ -95,11 +96,13 @@ Login does not use the ``RelayAddress`` or ``RelayPort`` options, please leave t
 - Port: The binded port of this server, this cannot conflict with other servers on the same machine (and must be exposed to the internet in production)
 
 World Server:
+
 ![image](https://github.com/jimdroberts/FishMMO/assets/26828397/d72ec972-b6cc-479f-8031-751d00ccb31d)
 
 The world server's config is the exact same as the login server, as it does not use the ``RelayAddress`` or ``RelayPort`` options. The only difference here is it's display name, and it runs on a different port.
 
 Scene Server:
+
 ![image](https://github.com/jimdroberts/FishMMO/assets/26828397/e72aa305-070f-4303-8c86-d00d088708cb)
 
 This is different than the last two configs.
