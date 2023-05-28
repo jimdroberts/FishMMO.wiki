@@ -1,4 +1,3 @@
-# World Boundaries
 World boundaries are used to keep players within your expected play area!
 
 World boundaries are always inclusive, so if a player is outside of these boundaries, they will be respawned.
