@@ -1,4 +1,3 @@
-# Teleporters
 Teleporters are how you move players between various scenes! These are handled by the Scene Server, and it is completely authoritive over this.
 
 ## Setup
