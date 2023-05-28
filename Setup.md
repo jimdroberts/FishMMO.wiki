@@ -65,7 +65,7 @@ When you do this, you'll be prompted for a directory, we recommend making a fold
 
 ![image](https://github.com/jimdroberts/FishMMO/assets/26828397/6e0cf901-6901-4230-9303-1e842276f06f)
 
-3. Launch ``FishMMOClient.exe`` (in your client build location), and ``START,bat`` (in your server build location)
+3. Launch ``FishMMOClient.exe`` (in your client build location), and ``START.bat`` (in your server build location)
 
 Congratulations! You're now up and running!
 
@@ -79,11 +79,36 @@ You will find 5 scenes:
 - ClientBootstrap: You can open and run it in editor to start the client, this is the default entry for client builds
 - LoginServer: You can open and run it in editor to start the login server
 - SceneServer: You can open and run it in editor to start the scene server
-- ServerLauncher: Do not run this in editor, it is the default entry point for server builds, and is configured to run Login, World, or a Scene server based on launch parameters
+- ServerLauncher: Do not run this in editor, it is the default entry point for server builds, and is configured to run Login, World, or a Scene server based on launch parameters, an example of this is in the previously mentioned ``START.bat``
 - WorldServer: You can open and run it in editor to start the world server
 
 ## Login, World, and Scene Server configuration
+Configuring these 3 can be done by editing the ``LoginServer.cfg``, ``WorldServer.cfg``, or ``SceneServer.cfg``.
 
+Login Server:
+![image](https://github.com/jimdroberts/FishMMO/assets/26828397/c01db946-5db7-4045-a929-c2984c4a6f17)
+
+Login does not use the ``RelayAddress`` or ``RelayPort`` options, please leave these as is.
+- ServerName: The display name in the console while running
+- MaximumClients: The max clients allowed to connect to an instance of this server
+- Address: The binded address of this server
+- Port: The binded port of this server, this cannot conflict with other servers on the same machine (and must be exposed to the internet in production)
+
+World Server:
+![image](https://github.com/jimdroberts/FishMMO/assets/26828397/d72ec972-b6cc-479f-8031-751d00ccb31d)
+
+The world server's config is the exact same as the login server, as it does not use the ``RelayAddress`` or ``RelayPort`` options. The only difference here is it's display name, and it runs on a different port.
+
+Scene Server:
+![image](https://github.com/jimdroberts/FishMMO/assets/26828397/e72aa305-070f-4303-8c86-d00d088708cb)
+
+This is different than the last two configs.
+- RelayAddress: This is the address of the world server this scene server is connected to
+- RelayPort: This is the port of the world server this scene server is connected to
+
+Beyond these differences, it also, like the world server, runs on a different port and has it's own display name.
+
+These are all used in editor in their original location (at the root of the project), and will be copied into server builds. In production with many of these servers, you will want to configure each server individually to prevent things such as port conflicts, naming servers based on their server (or other identifying value) to help finding out which server is which, and connecting scene servers to their corresponding world servers.
 
 ## Upgrade Guide
 Currently there is no good way to upgrade your project. We'll be working on this as time goes on.
