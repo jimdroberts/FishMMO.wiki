@@ -1,5 +1,4 @@
 # Bootstraps
-***
 ## ClientBootstrap
 ## ServerLauncher
 ## LoginServer
