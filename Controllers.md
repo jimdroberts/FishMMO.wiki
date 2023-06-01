@@ -1,13 +1,13 @@
-# Ability Controller
-# Achievement Controller
-# Buff Controller
-# Cooldown Controller
-# Character Attribute Controller
-# Character Damage Controller
-# Inventory Controller
-# Equipment Controller
-# Guild Controller
-# Party Controller
-# Quest Controller
-# Target Controller
-# Local Input Controller
+# Ability
+# Achievement
+# Buff
+# Cooldown
+# Character Attribute
+# Character Damage
+# Inventory
+# Equipment
+# Guild
+# Party
+# Quest
+# Target
+# Local Input
