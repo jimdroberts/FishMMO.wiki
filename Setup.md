@@ -22,8 +22,10 @@ You will not have a console output in some cases if it is already detected and i
 After the above is complete, please ensure you have Unity ``2022.1.23f`` installed. Other versions can be used, but there are no guarantees it will work as expected. This will be updated over time.
 
 ## Initial Setup
-Open the ``FishMO-DB`` solution located in the ``FishMMO-DB`` directory, and build the ``FishMMO-DB`` project in **RELEASE** mode.
 Open the ``FishMO-Utils`` solution located in the ``FishMMO-Utils`` directory, and build the ``FishMMO-Utils`` project in **RELEASE** mode.
+
+Open the ``FishMO-DB`` solution located in the ``FishMMO-DB`` directory, and build the ``FishMMO-DB`` project in **RELEASE** mode.
+
 
 This will copy a file named ``FishMMO-DB.dll`` into your ``FishMMO/Assets/Plugins/Database`` directory. This is used by all of the servers in order to connect to, and do operations with, your database.
 
