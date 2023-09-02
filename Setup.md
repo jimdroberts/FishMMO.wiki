@@ -38,7 +38,7 @@ You will need to:
 1. Create a container (this will be used for your PostgreSQL database)
 2. Create an initial migration (this will be used to get the database compatible with the project, you can create a new migration if you need to update the database in the future)
 
-If you do not wish to use this setup method, please install and run a PostgreSQL database, build an entity framework migration, and execute this on your database.
+If you do not wish to use this setup method, please install and run a PostgreSQL v14 database, build an entity framework migration, and execute this on your database.
 
 ## Database configuration
 If you did a custom installation, or have secured your database, you will need to update the ``Database.cfg``, located in the root directory of the project. Open it in a text editing program, and you will see something like the below:
