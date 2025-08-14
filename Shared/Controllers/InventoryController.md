@@ -1,5 +1,3 @@
-# InventoryController Tutorial
-
 ## Introduction
 
 `InventoryController` is a component in FishMMO-Unity that manages a character's inventory slots, item activation, slot manipulation, and network synchronization. It provides a robust, event-driven system for MMO-style inventory management, supporting client-server updates and integration with other item systems.
