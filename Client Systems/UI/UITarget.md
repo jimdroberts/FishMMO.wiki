@@ -1,5 +1,3 @@
-# UITarget Tutorial
-
 ## Introduction
 
 `UITarget` is a Unity UI component in FishMMO-Unity that displays information about the player's current target, such as an enemy, NPC, interactable object, or teleporter. It shows the target's name, health, and can display overhead labels in the game world. This tutorial explains its features, usage, extension points, and best practices for integrating and customizing the target UI in your project.
