@@ -1,5 +1,3 @@
-# GuildController Tutorial
-
 ## Introduction
 
 `GuildController` is a component in FishMMO-Unity that manages a character's guild membership, events, and synchronization. It provides a robust, event-driven system for MMO-style guild features, including invites, membership, ranks, and networked updates.
