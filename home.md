@@ -1,10 +1,15 @@
 # Wiki Home
 
-This is the home page for the wiki. Below are the links to all available pages:
+This is the home page for the wiki. Below are the links to all available pages, categorized by directories:
+
+## Client Systems
 
 - [CinematicCamera](https://github.com/jimdroberts/FishMMO/wiki/CinematicCamera)
 - [ClientNamingSystem](https://github.com/jimdroberts/FishMMO/wiki/ClientNamingSystem)
 - [InputManager](https://github.com/jimdroberts/FishMMO/wiki/InputManager)
+
+## Client Systems/UI
+
 - [Cached3DLabel-LabelMaker](https://github.com/jimdroberts/FishMMO/wiki/Cached3DLabel-LabelMaker)
 - [CanvasCrawler](https://github.com/jimdroberts/FishMMO/wiki/CanvasCrawler)
 - [UIAbilities](https://github.com/jimdroberts/FishMMO/wiki/UIAbilities)
@@ -46,6 +51,9 @@ This is the home page for the wiki. Below are the links to all available pages:
 - [UIServerSelect](https://github.com/jimdroberts/FishMMO/wiki/UIServerSelect)
 - [UITarget](https://github.com/jimdroberts/FishMMO/wiki/UITarget)
 - [UITooltip](https://github.com/jimdroberts/FishMMO/wiki/UITooltip)
+
+## Server Systems
+
 - [AccountCreationSystem](https://github.com/jimdroberts/FishMMO/wiki/AccountCreationSystem)
 - [AccountManager](https://github.com/jimdroberts/FishMMO/wiki/AccountManager)
 - [AchievementSystem](https://github.com/jimdroberts/FishMMO/wiki/AchievementSystem)
@@ -68,12 +76,18 @@ This is the home page for the wiki. Below are the links to all available pages:
 - [ServerSelectSystem](https://github.com/jimdroberts/FishMMO/wiki/ServerSelectSystem)
 - [WorldSceneSystem](https://github.com/jimdroberts/FishMMO/wiki/WorldSceneSystem)
 - [WorldServerSystem](https://github.com/jimdroberts/FishMMO/wiki/WorldServerSystem)
+
+## Shared
+
 - [BaseCharacter](https://github.com/jimdroberts/FishMMO/wiki/BaseCharacter)
 - [BootstrapSystem](https://github.com/jimdroberts/FishMMO/wiki/BootstrapSystem)
 - [CharacterBehaviour](https://github.com/jimdroberts/FishMMO/wiki/CharacterBehaviour)
 - [Constants](https://github.com/jimdroberts/FishMMO/wiki/Constants)
 - [MainBootstrapSystem](https://github.com/jimdroberts/FishMMO/wiki/MainBootstrapSystem)
 - [ObjectSpawner](https://github.com/jimdroberts/FishMMO/wiki/ObjectSpawner)
+
+## Shared/Controllers
+
 - [AbilityController](https://github.com/jimdroberts/FishMMO/wiki/AbilityController)
 - [AchievementController](https://github.com/jimdroberts/FishMMO/wiki/AchievementController)
 - [BankController](https://github.com/jimdroberts/FishMMO/wiki/BankController)
@@ -89,8 +103,15 @@ This is the home page for the wiki. Below are the links to all available pages:
 - [LocalInputController](https://github.com/jimdroberts/FishMMO/wiki/LocalInputController)
 - [PartyController](https://github.com/jimdroberts/FishMMO/wiki/PartyController)
 - [TargetController](https://github.com/jimdroberts/FishMMO/wiki/TargetController)
+
+## Utility & Miscellaneous
+
 - [PhysicsTicker](https://github.com/jimdroberts/FishMMO/wiki/PhysicsTicker)
+
+## World & Scene Management
+
 - [SceneBoundary](https://github.com/jimdroberts/FishMMO/wiki/SceneBoundary)
 - [TerrainBoundary](https://github.com/jimdroberts/FishMMO/wiki/TerrainBoundary)
 - [WorldSceneDetails](https://github.com/jimdroberts/FishMMO/wiki/WorldSceneDetails)
 - [WorldSceneSettings](https://github.com/jimdroberts/FishMMO/wiki/WorldSceneSettings)
+
