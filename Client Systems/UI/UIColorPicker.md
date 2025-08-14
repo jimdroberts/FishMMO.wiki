@@ -1,5 +1,3 @@
-# UIColorPicker Tutorial
-
 ## Introduction
 
 `UIColorPicker` is a comprehensive color selection UI control in FishMMO-Unity. It allows users to pick colors using HSV and RGB sliders, input hexadecimal values, and see real-time updates in a preview. It is ideal for character customization, UI theming, or any feature requiring user-driven color selection.
