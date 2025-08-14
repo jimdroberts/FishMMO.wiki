@@ -1,12 +1,10 @@
-# UISelector Tutorial
-
 ## Introduction
 
 `UISelector` is a reusable UI control in FishMMO-Unity that presents a list of selectable options to the user. It dynamically creates buttons for each option, manages selection state, and provides callbacks for accept/cancel actions. This makes it ideal for item pickers, event selectors, or any scenario where the player must choose from a list.
 
 ---
 
-## 1. What is UISelector?
+## What is UISelector?
 
 - Inherits from `UIControl` and provides a modal selection interface.
 - Dynamically generates a list of buttons for selectable objects.
@@ -15,7 +13,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **Dynamic Button Generation**: Instantiates a button for each selectable object using a prefab.
 - **Selection State**: Tracks the currently selected index and highlights the chosen option.
@@ -25,7 +23,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Opening the Selector
 ```csharp
@@ -41,7 +39,7 @@ uiSelector.Open(myObjectList, selectedId => {
 
 ---
 
-## 4. Customization
+## Customization
 
 - Assign a custom button prefab (`UITooltipButton`) and parent transform for layout.
 - Extend or override methods for custom selection logic or UI feedback.
@@ -49,7 +47,7 @@ uiSelector.Open(myObjectList, selectedId => {
 
 ---
 
-## 5. Best Practices
+## Best Practices
 
 - Always call `Open()` with a fresh list and callback for each use.
 - Use the provided cleanup logic to avoid memory leaks or stale UI.
