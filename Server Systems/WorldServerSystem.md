@@ -1,5 +1,3 @@
-# WorldServerSystem Tutorial
-
 ## Introduction
 
 The `WorldServerSystem` is a foundational server-side component in FishMMO-Unity responsible for registering the world server with the database and maintaining its status through periodic heartbeat (pulse) updates. It tracks the server's connection state, manages its database ID, and ensures the server's character count and lock status are kept up to date for other systems and services.
