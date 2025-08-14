@@ -1,5 +1,3 @@
-# WorldSceneSystem Tutorial
-
 ## Introduction
 
 The `WorldSceneSystem` is a core server-side component in FishMMO-Unity responsible for managing player connections, scene assignment, and queueing for both open world and instanced scenes. It coordinates with the database and other server systems to ensure players are assigned to the correct scene, handles authentication, and manages scene load balancing.
