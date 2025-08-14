@@ -1,6 +1,4 @@
-# Wiki Home
-
-This is the home page for the wiki. Below are the links to all available pages, categorized by directories:
+This is the home page for the FishMMO wiki. Below are the links to all available pages, categorized by directories:
 
 ## Client Systems
 
