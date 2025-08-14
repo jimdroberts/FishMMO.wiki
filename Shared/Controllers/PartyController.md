@@ -1,5 +1,3 @@
-# PartyController Tutorial
-
 ## Introduction
 
 `PartyController` is a core component in FishMMO-Unity responsible for managing party membership, invitations, and ranks for a character. It handles network broadcasts, event invocation, and provides hooks for UI and gameplay systems to react to party changes in real time.
