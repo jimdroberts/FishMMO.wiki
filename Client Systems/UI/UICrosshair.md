@@ -1,5 +1,3 @@
-# UICrosshair Tutorial
-
 ## Introduction
 
 `UICrosshair` is a simple Unity UI component in FishMMO-Unity that manages the display of the crosshair on the player's screen. It automatically shows or hides the crosshair based on the current mouse mode, providing clear visual feedback for targeting and interaction. This tutorial explains its features, usage, extension points, and best practices for integrating and customizing the crosshair UI in your project.
