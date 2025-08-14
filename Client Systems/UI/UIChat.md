@@ -1,5 +1,3 @@
-# UIChat Tutorial
-
 ## Introduction
 
 `UIChat` is a Unity UI component that manages the in-game chat interface in the FishMMO-Unity client. It supports multiple chat channels, tabs, message rate limiting, and integrates with the networked chat system. This tutorial explains its features, usage, extension points, and best practices for customizing the chat UI.
