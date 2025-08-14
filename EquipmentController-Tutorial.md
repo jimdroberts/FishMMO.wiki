@@ -6,7 +6,7 @@
 
 ---
 
-## 1. What is EquipmentController?
+## What is EquipmentController?
 
 - Inherits from `ItemContainer` and implements `IEquipmentController`.
 - Manages equipment slots for all equippable item types (one slot per `ItemSlot` enum value).
@@ -15,7 +15,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **Slot Management**: Supports equipping, unequipping, and swapping items between equipment slots and other containers (inventory, bank).
 - **Equip/Unequip Logic**: Ensures slot compatibility, handles attribute changes, and manages item ownership.
@@ -26,7 +26,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Adding EquipmentController to a Character
 - Attach `EquipmentController` to your character prefab (player or NPC).
@@ -49,7 +49,7 @@ equipmentController.Activate(slotIndex);
 
 ---
 
-## 4. Client/Server Synchronization
+## Client/Server Synchronization
 
 - **Broadcasts**: On the client, registers for equipment update broadcasts from the server.
 - **State Reset**: Clears all equipment on character reset or respawn.
@@ -57,7 +57,7 @@ equipmentController.Activate(slotIndex);
 
 ---
 
-## 5. Best Practices
+## Best Practices
 
 - Use the `ItemSlot` enum to define all possible equipment slots.
 - Always clear/reset equipment state on character respawn or state reset.

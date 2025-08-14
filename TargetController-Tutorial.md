@@ -6,7 +6,7 @@
 
 ---
 
-## 1. What is TargetController?
+## What is TargetController?
 
 - Inherits from `CharacterBehaviour` and implements `ITargetController`.
 - Manages the process of selecting and updating a target (e.g., another player, NPC, or object) based on raycasts from the camera or character.
@@ -15,7 +15,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **Raycast Targeting**: Uses raycasts from the camera (or character) to select targets within a configurable distance and layer mask.
 - **Event-Driven**: Provides events for target change, update, and clear, making it easy to connect to UI and gameplay systems.
@@ -24,7 +24,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Subscribing to Target Events
 ```csharp
@@ -44,7 +44,7 @@ Transform lastTarget = controller.Last.Target;
 
 ---
 
-## 4. Targeting Logic
+## Targeting Logic
 
 - The controller performs a raycast from the camera (or character) each update tick.
 - If a valid target is hit, it updates the `Current` target and fires the appropriate events.
@@ -54,7 +54,7 @@ Transform lastTarget = controller.Last.Target;
 
 ---
 
-## 5. Best Practices
+## Best Practices
 
 - Use the provided events to keep your UI and gameplay logic decoupled from the targeting system.
 - Adjust the `LayerMask` to control what can be targeted (e.g., only enemies, interactables, etc.).

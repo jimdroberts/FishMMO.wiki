@@ -6,7 +6,7 @@
 
 ---
 
-## 1. What is LocalInputController?
+## What is LocalInputController?
 
 - A MonoBehaviour attached to the local player's client.
 - Handles keyboard, mouse, and UI input for movement, camera, and gameplay actions.
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **Movement Input**: Processes WASD, jump, crouch, sprint, and orientation for KCC.
 - **Camera Control**: Handles mouse look, zoom, and toggling first-person/third-person views.
@@ -27,7 +27,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Initialization
 ```csharp
@@ -57,7 +57,7 @@ if (InputManager.GetKeyDown("Interact")) {
 
 ---
 
-## 4. Best Practices
+## Best Practices
 
 - Always check for input focus (`UIManager.InputControlHasFocus()`) before processing gameplay input.
 - Use `Initialize()` and `Deinitialize()` to manage event subscriptions and avoid memory leaks.

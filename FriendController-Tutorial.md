@@ -6,7 +6,7 @@
 
 ---
 
-## 1. What is FriendController?
+## What is FriendController?
 
 - Inherits from `CharacterBehaviour` and implements `IFriendController`.
 - Tracks a set of friend IDs for the character.
@@ -15,7 +15,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **Friend Management**: Supports adding and removing friends by unique ID.
 - **Event-Driven**: Exposes events for friend addition and removal, including online status.
@@ -24,7 +24,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Adding FriendController to a Character
 - Attach `FriendController` to your character prefab (player or NPC).
@@ -42,7 +42,7 @@ friendController.OnRemoveFriend += (id) => { /* Update UI */ };
 
 ---
 
-## 4. Client/Server Synchronization
+## Client/Server Synchronization
 
 - **Broadcasts**: On the client, registers for friend add/remove broadcasts from the server.
 - **State Reset**: Clears all friends on character reset or respawn.
@@ -50,7 +50,7 @@ friendController.OnRemoveFriend += (id) => { /* Update UI */ };
 
 ---
 
-## 5. Best Practices
+## Best Practices
 
 - Use unique IDs for each friend to avoid duplicates.
 - Always clear/reset the friend list on character respawn or state reset.

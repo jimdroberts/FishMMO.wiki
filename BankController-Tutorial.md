@@ -6,7 +6,7 @@
 
 ---
 
-## 1. What is BankController?
+## What is BankController?
 
 - Inherits from `ItemContainer` and implements `IBankController`.
 - Manages a large number of bank slots (default: 100) for storing items and currency.
@@ -15,7 +15,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **Slot Management**: Supports adding, removing, and swapping items between bank slots and with inventory.
 - **Currency Management**: Tracks the amount of currency stored in the bank.
@@ -25,7 +25,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Adding BankController to a Character
 - Attach `BankController` to your character prefab (player or NPC).
@@ -45,7 +45,7 @@ if (bankController.CanSwapItemSlots(from, to, InventoryType.Bank))
 
 ---
 
-## 4. Client/Server Synchronization
+## Client/Server Synchronization
 
 - **Broadcasts**: On the client, registers for bank update broadcasts from the server.
 - **State Reset**: Clears all items and currency on character reset or respawn.
@@ -53,7 +53,7 @@ if (bankController.CanSwapItemSlots(from, to, InventoryType.Bank))
 
 ---
 
-## 5. Best Practices
+## Best Practices
 
 - Use a fixed slot count for predictable bank management.
 - Always clear/reset bank state on character respawn or state reset.

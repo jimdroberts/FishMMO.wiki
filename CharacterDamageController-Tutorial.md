@@ -6,7 +6,7 @@
 
 ---
 
-## 1. What is CharacterDamageController?
+## What is CharacterDamageController?
 
 - Inherits from `CharacterBehaviour` and implements `ICharacterDamageController`.
 - Tracks and manages the character's health resource attribute.
@@ -15,7 +15,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **Damage & Resistance**: Applies incoming damage, subtracts resistances, and clamps results.
 - **Healing**: Supports direct and complete healing, with achievement integration.
@@ -26,7 +26,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Adding CharacterDamageController to a Character
 - Attach `CharacterDamageController` to your character prefab (player or NPC).
@@ -46,7 +46,7 @@ characterDamageController.Heal(healer, amount);
 
 ---
 
-## 4. Death, Buffs, and Pets
+## Death, Buffs, and Pets
 
 - **Death**: When health reaches zero, triggers kill/death achievements, removes all buffs, and can kill the character's pet.
 - **Buff Removal**: On death, all non-permanent buffs are removed via the BuffController.
@@ -54,14 +54,14 @@ characterDamageController.Heal(healer, amount);
 
 ---
 
-## 5. Achievements & Factions
+## Achievements & Factions
 
 - Integrates with the AchievementController to increment damage, kill, heal, and death achievements.
 - Adjusts faction standings on kill events if both killer and defender have faction controllers.
 
 ---
 
-## 6. Best Practices
+## Best Practices
 
 - Always check the `IsAlive` property before performing actions that require a living character.
 - Use the `Immortal` flag for invulnerability effects or special states.

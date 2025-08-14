@@ -6,7 +6,7 @@
 
 ---
 
-## 1. What is ItemContainer?
+## What is ItemContainer?
 
 - Inherits from `CharacterBehaviour` and implements `IItemContainer`.
 - Provides core logic for managing a list of item slots and the items they contain.
@@ -15,7 +15,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **Slot Management**: Supports adding, removing, and swapping items between slots.
 - **Stacking**: Handles stackable items, including adding to existing stacks and splitting stacks.
@@ -25,7 +25,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Extending ItemContainer
 - Create a new class that inherits from `ItemContainer` (e.g., `InventoryController`).
@@ -48,7 +48,7 @@ itemContainer.RemoveItem(slotIndex);
 
 ---
 
-## 4. Slot and Item Queries
+## Slot and Item Queries
 
 - **IsValidSlot(slot)**: Checks if a slot index is valid.
 - **IsSlotEmpty(slot)**: Checks if a slot is empty.
@@ -59,7 +59,7 @@ itemContainer.RemoveItem(slotIndex);
 
 ---
 
-## 5. Best Practices
+## Best Practices
 
 - Use `ItemContainer` as the base for all item storage systems to ensure consistency and code reuse.
 - Always validate slot indices before accessing or modifying slots.

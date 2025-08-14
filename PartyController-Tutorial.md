@@ -6,7 +6,7 @@
 
 ---
 
-## 1. What is PartyController?
+## What is PartyController?
 
 - Inherits from `CharacterBehaviour` and implements `IPartyController`.
 - Manages the party state for a character, including joining, leaving, inviting, and tracking party members.
@@ -15,7 +15,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **Event-Driven**: Provides events for party creation, invites, member addition/removal, and party validation.
 - **Network Integration**: Registers and handles network broadcasts for all major party actions.
@@ -25,7 +25,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Subscribing to Party Events
 ```csharp
@@ -45,7 +45,7 @@ PartyRank rank = partyController.Rank;
 
 ---
 
-## 4. Network Synchronization
+## Network Synchronization
 
 - On the client, `PartyController` registers for party-related broadcasts when the character is owned by the local player.
 - Handles the following broadcasts:
@@ -59,7 +59,7 @@ PartyRank rank = partyController.Rank;
 
 ---
 
-## 5. Best Practices
+## Best Practices
 
 - Always subscribe/unsubscribe to events in your UI or gameplay scripts to avoid memory leaks.
 - Use the provided events to keep your UI and logic decoupled from the networking layer.

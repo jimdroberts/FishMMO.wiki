@@ -6,13 +6,13 @@ The `BootstrapSystem` is a foundational class in FishMMO-Unity for managing the 
 
 ---
 
-## 1. What is BootstrapSystem?
+## What is BootstrapSystem?
 
 `BootstrapSystem` is a MonoBehaviour that automates the process of loading assets and scenes in a specific order, supporting Editor, Standalone, and WebGL builds. It provides hooks for progress tracking, error handling, and custom logic, making it ideal for complex or multi-scene Unity projects.
 
 ---
 
-## 2. When Should You Use It?
+## When Should You Use It?
 
 - When your game requires multiple scenes or assets to be loaded before gameplay starts.
 - When you want to show a loading screen with real progress updates.
@@ -21,7 +21,7 @@ The `BootstrapSystem` is a foundational class in FishMMO-Unity for managing the 
 
 ---
 
-## 3. Basic Setup
+## Basic Setup
 
 ### Step 1: Add BootstrapSystem to a GameObject
 
@@ -49,7 +49,7 @@ void OnSceneLoaded(Scene scene, LoadSceneMode mode)
 
 ---
 
-## 4. Customizing the Bootstrap Flow
+## Customizing the Bootstrap Flow
 
 You can extend `BootstrapSystem` to add custom logic at different stages:
 
@@ -74,7 +74,7 @@ public class MyBootstrap : BootstrapSystem
 
 ---
 
-## 5. Advanced Usage Scenarios
+## Advanced Usage Scenarios
 
 - **Chained Bootstrapping**: When a scene loads another scene, any `BootstrapSystem` in the new scene will be automatically triggered.
 - **Platform-Specific Loading**: Use the Editor, Standalone, and WebGL lists to optimize loading for each platform.
@@ -83,7 +83,7 @@ public class MyBootstrap : BootstrapSystem
 
 ---
 
-## 6. Tips & Best Practices
+## Tips & Best Practices
 
 - Always ensure each scene that needs initialization has a `BootstrapSystem`.
 - Use the provided hooks to keep your initialization logic organized and modular.

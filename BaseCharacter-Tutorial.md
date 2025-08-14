@@ -6,7 +6,7 @@
 
 ---
 
-## 1. What is BaseCharacter?
+## What is BaseCharacter?
 
 - Inherits from `NetworkBehaviour` (FishNet) and implements `ICharacter`.
 - Serves as the foundation for all player and NPC character entities.
@@ -15,7 +15,7 @@
 
 ---
 
-## 2. Behaviour Registration System
+## Behaviour Registration System
 
 - Maintains a dictionary mapping interface types to `ICharacterBehaviour` implementations.
 - Allows modular, component-based design: attach multiple behaviours (e.g., movement, combat, abilities) to a character.
@@ -37,7 +37,7 @@ if (character.TryGet<IMovementBehaviour>(out var movement))
 
 ---
 
-## 3. Character State and Flags
+## Character State and Flags
 
 - Uses an integer `Flags` field to store bitwise state flags (e.g., status effects, states).
 - Provides methods to enable/disable flags using bitwise operations.
@@ -45,7 +45,7 @@ if (character.TryGet<IMovementBehaviour>(out var movement))
 
 ---
 
-## 4. Prefab and Model Instantiation
+## Prefab and Model Instantiation
 
 - Handles instantiation of race models and mesh roots (client-side only).
 - Cleans up old models and attaches new ones to the correct hierarchy.
@@ -53,14 +53,14 @@ if (character.TryGet<IMovementBehaviour>(out var movement))
 
 ---
 
-## 5. Unity Lifecycle and Initialization
+## Unity Lifecycle and Initialization
 
 - On `Awake`, caches core references (Transform, GameObject, Collider), sets the correct layer, and initializes all attached `ICharacterBehaviour` components.
 - Calls `OnAwake` for custom initialization after all behaviours are set up.
 
 ---
 
-## 6. Extending BaseCharacter
+## Extending BaseCharacter
 
 - Derive your own character classes from `BaseCharacter` to add game-specific logic (e.g., player controls, AI, stats).
 - Attach custom `CharacterBehaviour` components to add modular features.
@@ -68,7 +68,7 @@ if (character.TryGet<IMovementBehaviour>(out var movement))
 
 ---
 
-## 7. Best Practices
+## Best Practices
 
 - Use the behaviour registration system to keep character logic modular and maintainable.
 - Always use the provided methods to register/unregister behaviours.
@@ -77,7 +77,7 @@ if (character.TryGet<IMovementBehaviour>(out var movement))
 
 ---
 
-## 8. Extending BaseCharacter: NPC and PlayerCharacter
+## Extending BaseCharacter: NPC and PlayerCharacter
 
 ### NPC (Non-Player Character)
 - `NPC` extends `BaseCharacter` to represent AI-controlled entities in the world.

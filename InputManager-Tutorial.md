@@ -6,7 +6,7 @@
 
 ---
 
-## 1. What is InputManager?
+## What is InputManager?
 
 - A static class that manages all input for the client, including keyboard, mouse, and virtual axes.
 - Allows for custom virtual key and axis names, making input remapping and configuration easy.
@@ -15,7 +15,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **Virtual Key Mapping**: Map custom string names (e.g., "Jump", "Inventory") to Unity `KeyCode`s for flexible input handling and rebinding.
 - **Virtual Axis Mapping**: Map custom axis names to Unity Input Manager axes (e.g., "Vertical", "Horizontal").
@@ -25,7 +25,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Getting Input
 ```csharp
@@ -59,7 +59,7 @@ InputManager.AddAxis("Horizontal", "Horizontal");
 
 ---
 
-## 4. Best Practices
+## Best Practices
 
 - Use virtual key/axis names throughout your code for maximum flexibility and easy rebinding.
 - Always check for UI focus before processing gameplay input to avoid conflicts.

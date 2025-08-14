@@ -6,7 +6,7 @@
 
 ---
 
-## 1. What is CharacterAttributeController?
+## What is CharacterAttributeController?
 
 - Inherits from `CharacterBehaviour` and implements `ICharacterAttributeController`.
 - Manages all non-resource (e.g., strength, agility) and resource (e.g., health, mana, stamina) attributes for a character.
@@ -15,7 +15,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **Attribute Initialization**: Loads all attributes from a ScriptableObject database and sets up dependencies.
 - **Resource Management**: Manages health, mana, stamina, and their regeneration.
@@ -26,7 +26,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Adding CharacterAttributeController to a Character
 - Attach `CharacterAttributeController` to your character prefab (player or NPC).
@@ -46,14 +46,14 @@ float healthPercent = attributeController.GetHealthResourceAttributeCurrentPerce
 
 ---
 
-## 4. Attribute Dependencies and Regeneration
+## Attribute Dependencies and Regeneration
 
 - **Dependencies**: Attributes can have parent, child, and dependant relationships, allowing for derived stats (e.g., max health based on strength).
 - **Regeneration**: Health, mana, and stamina are regenerated at fixed intervals based on their respective regeneration attributes.
 
 ---
 
-## 5. Client/Server Synchronization
+## Client/Server Synchronization
 
 - **Payloads**: Reads and writes attribute state over the network for synchronization.
 - **Broadcasts**: On the client, registers for attribute update broadcasts from the server.
@@ -62,7 +62,7 @@ float healthPercent = attributeController.GetHealthResourceAttributeCurrentPerce
 
 ---
 
-## 6. Best Practices
+## Best Practices
 
 - Use a template database to define all possible attributes for your game.
 - Set up attribute dependencies for derived stats and complex calculations.

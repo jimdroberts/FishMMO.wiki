@@ -6,7 +6,7 @@
 
 ---
 
-## 1. What is UIManager?
+## What is UIManager?
 
 - A static class that manages all UI controls (windows, panels, overlays) by name.
 - Handles registration, visibility, focus, and closing of UI elements.
@@ -15,7 +15,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **Registration**: Register and unregister UI controls for global access by name.
 - **Visibility Management**: Show, hide, and toggle visibility of any UI control.
@@ -26,7 +26,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Registering and Accessing Controls
 ```csharp
@@ -67,7 +67,7 @@ UIManager.CloseNext();
 
 ---
 
-## 4. Best Practices
+## Best Practices
 
 - Register all UI controls at startup for global access.
 - Use focus checks to prevent input conflicts between UI and gameplay.

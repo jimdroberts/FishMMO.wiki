@@ -6,7 +6,7 @@
 
 ---
 
-## 1. What is AchievementController?
+## What is AchievementController?
 
 - Inherits from `CharacterBehaviour` and implements `IAchievementController`.
 - Tracks all achievements for a character using a dictionary keyed by template ID.
@@ -15,7 +15,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **Progress Tracking**: Maintains current value and tier for each achievement.
 - **Tier Advancement**: Automatically advances achievement tiers and triggers rewards/events when thresholds are reached.
@@ -24,7 +24,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Adding AchievementController to a Character
 - Attach `AchievementController` to your character prefab (player or NPC).
@@ -44,7 +44,7 @@ IAchievementController.OnCompleteAchievement += (character, template, tier) => {
 
 ---
 
-## 4. Client/Server Synchronization
+## Client/Server Synchronization
 
 - **Broadcasts**: On the client, registers for achievement update broadcasts from the server.
 - **State Reset**: Clears all achievements on character reset or respawn.
@@ -52,7 +52,7 @@ IAchievementController.OnCompleteAchievement += (character, template, tier) => {
 
 ---
 
-## 5. Extending AchievementController
+## Extending AchievementController
 
 - Override virtual methods to add custom logic for achievement updates or completion.
 - Use the provided events to connect achievements to UI, notifications, or reward systems.
@@ -60,7 +60,7 @@ IAchievementController.OnCompleteAchievement += (character, template, tier) => {
 
 ---
 
-## 6. Best Practices
+## Best Practices
 
 - Use template IDs to uniquely identify each achievement.
 - Always clear/reset achievement state on character respawn or reset.

@@ -6,7 +6,7 @@
 
 ---
 
-## 1. What is AbilityController?
+## What is AbilityController?
 
 - Inherits from `CharacterBehaviour` and implements `IAbilityController`.
 - Handles the logic for activating, interrupting, and queuing abilities.
@@ -15,7 +15,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **Ability Activation & Queuing**: Supports activating abilities, queuing the next ability, and handling interrupts or cancels.
 - **Cooldown & Timing**: Tracks remaining time for activations and cooldowns, and integrates with character attributes for speed/cooldown reduction.
@@ -25,7 +25,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Adding AbilityController to a Character
 - Attach `AbilityController` to your character prefab (player or NPC).
@@ -45,7 +45,7 @@ abilityController.OnInterrupt += () => { /* Handle interrupts */ };
 
 ---
 
-## 4. Client/Server Synchronization
+## Client/Server Synchronization
 
 - **Seeds & RNG**: Uses deterministic seeds for ability randomization, ensuring consistent results across networked clients and the server.
 - **Payloads**: Reads and writes ability state over the network, synchronizing known abilities, events, and activation state.
@@ -54,7 +54,7 @@ abilityController.OnInterrupt += () => { /* Handle interrupts */ };
 
 ---
 
-## 5. Extending AbilityController
+## Extending AbilityController
 
 - Override virtual methods to add custom logic for ability activation, interruption, or event handling.
 - Use the provided events to connect ability state to UI, effects, or other gameplay systems.
@@ -62,7 +62,7 @@ abilityController.OnInterrupt += () => { /* Handle interrupts */ };
 
 ---
 
-## 6. Best Practices
+## Best Practices
 
 - Keep ability logic modular by using events and separating UI from core logic.
 - Use deterministic seeds for any randomization to ensure fair and synchronized gameplay.

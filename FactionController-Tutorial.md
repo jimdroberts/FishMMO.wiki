@@ -6,7 +6,7 @@
 
 ---
 
-## 1. What is FactionController?
+## What is FactionController?
 
 - Inherits from `CharacterBehaviour` and implements `IFactionController`.
 - Tracks all faction standings for a character using dictionaries keyed by faction template ID.
@@ -15,7 +15,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **Faction Tracking**: Maintains dictionaries for all, allied, neutral, and hostile factions.
 - **Alliance & Hostility**: Determines relationships with other characters (ally, neutral, enemy) based on faction standings, party, and guild.
@@ -25,7 +25,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Adding FactionController to a Character
 - Attach `FactionController` to your character prefab (player or NPC).
@@ -48,7 +48,7 @@ Color color = factionController.GetAllianceLevelColor(otherFactionController);
 
 ---
 
-## 4. Client/Server Synchronization
+## Client/Server Synchronization
 
 - **Payloads**: Reads and writes faction state over the network for synchronization.
 - **Broadcasts**: On the client, registers for faction update broadcasts from the server.
@@ -57,7 +57,7 @@ Color color = factionController.GetAllianceLevelColor(otherFactionController);
 
 ---
 
-## 5. Best Practices
+## Best Practices
 
 - Use the `RaceTemplate` to define initial faction standings for each character type.
 - Use the `IsAggressive` flag for PvP, hostile NPCs, or special events.

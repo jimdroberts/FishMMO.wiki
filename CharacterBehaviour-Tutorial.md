@@ -6,7 +6,7 @@
 
 ---
 
-## 1. What is CharacterBehaviour?
+## What is CharacterBehaviour?
 
 - Inherits from `NetworkBehaviour` (FishNet) and implements `ICharacterBehaviour`.
 - Used as a base for all scripts that add functionality to networked characters (e.g., movement, combat, abilities).
@@ -14,7 +14,7 @@
 
 ---
 
-## 2. How Does CharacterBehaviour Interface Between Client and Server?
+## How Does CharacterBehaviour Interface Between Client and Server?
 
 - **NetworkBehaviour Base**: By inheriting from `NetworkBehaviour`, `CharacterBehaviour` can use FishNet's built-in networking features, such as RPCs, networked variables, and authority checks.
 - **Lifecycle Hooks**: Methods like `OnStartCharacter` and `OnStopCharacter` are called at appropriate times on the client, allowing you to initialize or clean up client-specific logic (e.g., input, UI, effects).
@@ -24,7 +24,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Creating a Custom CharacterBehaviour
 
@@ -55,7 +55,7 @@ public class MyMovementBehaviour : CharacterBehaviour
 
 ---
 
-## 4. Lifecycle Overview
+## Lifecycle Overview
 
 - **Awake / OnAwake**: Early setup before the character reference is set.
 - **InitializeOnce**: Called once per behaviour instance, after the character is assigned.
@@ -65,7 +65,7 @@ public class MyMovementBehaviour : CharacterBehaviour
 
 ---
 
-## 5. Best Practices
+## Best Practices
 
 - Use `OnStartCharacter` and `OnStopCharacter` for client-specific logic (UI, input, effects).
 - Use `InitializeOnce` for logic that should run on both client and server.

@@ -6,7 +6,7 @@
 
 ---
 
-## 1. What is Cached3DLabel?
+## What is Cached3DLabel?
 
 - A MonoBehaviour representing a single 3D label in the world, using TextMeshPro for rendering.
 - Supports colored text, font size, world positioning, and timed/manual caching.
@@ -14,7 +14,7 @@
 
 ---
 
-## 2. What is LabelMaker?
+## What is LabelMaker?
 
 - A singleton MonoBehaviour that manages a pool of `Cached3DLabel` instances.
 - Provides static methods to display, cache, and clear 3D labels.
@@ -22,7 +22,7 @@
 
 ---
 
-## 3. Key Features
+## Key Features
 
 - **Pooling**: Labels are reused from a pool, minimizing allocations and improving performance.
 - **Flexible Display**: Easily display labels with custom text, color, size, position, and duration.
@@ -32,7 +32,7 @@
 
 ---
 
-## 4. Basic Usage
+## Basic Usage
 
 ### Displaying a 3D Label
 ```csharp
@@ -62,7 +62,7 @@ LabelMaker.Clear();
 
 ---
 
-## 5. Best Practices
+## Best Practices
 
 - Use pooling for all frequently created/destroyed labels (damage, names, etc.).
 - Use manual caching for persistent labels (e.g., player names) and timed caching for temporary effects.

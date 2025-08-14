@@ -6,7 +6,7 @@
 
 ---
 
-## 1. What is BuffController?
+## What is BuffController?
 
 - Inherits from `CharacterBehaviour` and implements `IBuffController`.
 - Tracks all active buffs for a character using a dictionary keyed by template ID.
@@ -15,7 +15,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **Buff Application & Stacking**: Supports applying new buffs, stacking existing ones, and resetting durations.
 - **Ticking & Expiration**: Updates buff timers each frame, triggers tick effects, and handles expiration or stack reduction.
@@ -24,7 +24,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Adding BuffController to a Character
 - Attach `BuffController` to your character prefab (player or NPC).
@@ -50,7 +50,7 @@ IBuffController.OnRemoveBuff += (buff) => { /* Remove buff icon */ };
 
 ---
 
-## 4. Client/Server Synchronization
+## Client/Server Synchronization
 
 - **Payloads**: Reads and writes buff state over the network for synchronization.
 - **Broadcasts**: On the client, registers for buff add/remove broadcasts from the server.
@@ -59,7 +59,7 @@ IBuffController.OnRemoveBuff += (buff) => { /* Remove buff icon */ };
 
 ---
 
-## 5. Extending BuffController
+## Extending BuffController
 
 - Override virtual methods to add custom logic for buff application, removal, or ticking.
 - Use the provided events to connect buffs to UI, notifications, or gameplay systems.
@@ -67,7 +67,7 @@ IBuffController.OnRemoveBuff += (buff) => { /* Remove buff icon */ };
 
 ---
 
-## 6. Best Practices
+## Best Practices
 
 - Use template IDs to uniquely identify each buff.
 - Always clear/reset buff state on character respawn or reset.

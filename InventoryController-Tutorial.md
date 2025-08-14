@@ -6,7 +6,7 @@
 
 ---
 
-## 1. What is InventoryController?
+## What is InventoryController?
 
 - Inherits from `ItemContainer` and implements `IInventoryController`.
 - Manages a fixed number of inventory slots (default: 32) for storing items.
@@ -15,7 +15,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **Slot Management**: Supports adding, removing, and swapping items between slots.
 - **Item Activation**: Allows items to be activated (used) if the character is alive.
@@ -25,7 +25,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Adding InventoryController to a Character
 - Attach `InventoryController` to your character prefab (player or NPC).
@@ -45,7 +45,7 @@ if (inventoryController.CanSwapItemSlots(from, to, InventoryType.Inventory))
 
 ---
 
-## 4. Client/Server Synchronization
+## Client/Server Synchronization
 
 - **Broadcasts**: On the client, registers for inventory update broadcasts from the server.
 - **State Reset**: Clears all items on character reset or respawn.
@@ -53,7 +53,7 @@ if (inventoryController.CanSwapItemSlots(from, to, InventoryType.Inventory))
 
 ---
 
-## 5. Best Practices
+## Best Practices
 
 - Use a fixed slot count for predictable inventory management.
 - Always clear/reset inventory state on character respawn or state reset.

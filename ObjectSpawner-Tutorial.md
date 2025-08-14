@@ -6,7 +6,7 @@
 
 ---
 
-## 1. What is ObjectSpawner?
+## What is ObjectSpawner?
 
 - Inherits from `NetworkBehaviour` and requires a `NetworkObject` component.
 - Manages the lifecycle of spawnable objects (NPCs, resources, etc.) in the world.
@@ -15,7 +15,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **Flexible Spawn Types**: Linear, Random, and Weighted spawn selection.
 - **Custom Respawn Conditions**: Supports both OR and AND logic for respawn conditions via `BaseRespawnCondition`.
@@ -25,7 +25,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Setting Up a Spawner
 - Attach `ObjectSpawner` to a GameObject with a `NetworkObject`.
@@ -44,7 +44,7 @@ objectSpawner.Despawn(spawnableInstance);
 
 ---
 
-## 4. Respawn Logic & Conditions
+## Respawn Logic & Conditions
 
 - **OR Conditions**: If any condition in `OrConditions` returns true, respawn is allowed.
 - **AND Conditions**: All conditions in `TrueConditions` must return true for respawn.
@@ -53,7 +53,7 @@ objectSpawner.Despawn(spawnableInstance);
 
 ---
 
-## 5. Best Practices
+## Best Practices
 
 - Use object pooling for all networked objects to maximize performance.
 - Visualize and adjust the bounding box in the Unity Editor for precise spawn control.

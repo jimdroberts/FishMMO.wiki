@@ -6,7 +6,7 @@
 
 ---
 
-## 1. What is CanvasCrawler?
+## What is CanvasCrawler?
 
 - A MonoBehaviour that crawls a Unity Canvas and applies settings to all supported UI components.
 - Uses a configuration file to define color, font, and other UI properties.
@@ -15,7 +15,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **Automated Theming**: Applies consistent colors, fonts, and other settings to all UI elements in a Canvas.
 - **Configuration Driven**: Loads settings from a configuration file, with sensible defaults if not found.
@@ -25,7 +25,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Setup
 1. Add the `CanvasCrawler` component to a GameObject with a `Canvas`.
@@ -40,7 +40,7 @@ CanvasCrawler.Crawl(myCanvas);
 
 ---
 
-## 4. Customization & Extension
+## Customization & Extension
 
 - Add new entries to `CanvasSettingsMap` to support additional UI component types.
 - Implement new `BaseCanvasTypeSettings` subclasses for custom behavior.
@@ -48,7 +48,7 @@ CanvasCrawler.Crawl(myCanvas);
 
 ---
 
-## 5. Best Practices
+## Best Practices
 
 - Use CanvasCrawler to enforce a consistent UI theme across your project.
 - Exclude special-case UI elements by naming them with "Ignore".

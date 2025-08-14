@@ -6,7 +6,7 @@
 
 ---
 
-## 1. What is ClientNamingSystem?
+## What is ClientNamingSystem?
 
 - A static class that maps IDs to names (and vice versa) for characters and other entities.
 - Handles network broadcasts to resolve names and IDs from the server.
@@ -15,7 +15,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **ID-to-Name Lookup**: Retrieve a name for a given ID, with automatic server requests if not cached.
 - **Name-to-ID Lookup**: Retrieve an ID for a given name, with server fallback if not cached.
@@ -25,7 +25,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Initialization and Cleanup
 ```csharp
@@ -51,7 +51,7 @@ ClientNamingSystem.GetCharacterID("PlayerName", id => {
 
 ---
 
-## 4. Best Practices
+## Best Practices
 
 - Always use the provided async callbacks to handle name/ID resolution, as data may not be immediately available.
 - Call `Initialize()` at client startup and `Destroy()` on shutdown to manage network handlers and cache.

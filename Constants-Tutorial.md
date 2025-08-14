@@ -6,7 +6,7 @@ The `Constants` class in FishMMO-Unity is a static utility class that centralize
 
 ---
 
-## 1. What is the Constants Class?
+## What is the Constants Class?
 
 `Constants` is a static class containing:
 - Project-wide configuration values (e.g., directory names, file paths, project names)
@@ -17,7 +17,7 @@ The `Constants` class in FishMMO-Unity is a static utility class that centralize
 
 ---
 
-## 2. When Should You Use It?
+## When Should You Use It?
 
 - When you need to reference a shared value (like a directory name or max username length) in multiple scripts
 - When you want to validate user input (IP addresses, usernames, passwords, etc.)
@@ -26,7 +26,7 @@ The `Constants` class in FishMMO-Unity is a static utility class that centralize
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Accessing Constants
 
@@ -54,7 +54,7 @@ if (!Constants.IsAddressValid(ipAddress))
 
 ---
 
-## 4. Structure Overview
+## Structure Overview
 
 - **TemplateTypeCache**: List of template type names used for caching and reflection.
 - **IsAddressValid**: Validates IP addresses and hostnames.
@@ -66,7 +66,7 @@ if (!Constants.IsAddressValid(ipAddress))
 
 ---
 
-## 5. Extending Constants
+## Extending Constants
 
 To add your own constants or validation methods, simply add new static fields or methods to the appropriate nested class, or create a new nested class for your feature area.
 
@@ -81,7 +81,7 @@ public static class MyFeature
 
 ---
 
-## 6. Best Practices
+## Best Practices
 
 - Use `Constants` for any value or rule that is referenced in more than one place.
 - Avoid hardcoding strings, numbers, or regex patterns in your business logic—put them in `Constants` instead.

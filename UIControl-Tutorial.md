@@ -6,7 +6,7 @@
 
 ---
 
-## 1. What is UIControl?
+## What is UIControl?
 
 - An abstract MonoBehaviour that all UI windows, panels, and overlays inherit from.
 - Handles registration with `UIManager`, visibility toggling, focus, and input field management.
@@ -15,7 +15,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **Visibility Management**: Show, hide, and toggle UI elements, with support for always-open and close-on-escape modes.
 - **Focus Handling**: Tracks focus state, pointer events, and input field focus for robust UI interaction.
@@ -27,7 +27,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Creating a Custom UI Control
 ```csharp
@@ -55,7 +55,7 @@ myUIControl.ToggleVisibility();
 
 ---
 
-## 4. Best Practices
+## Best Practices
 
 - Inherit from `UIControl` for all major UI windows and panels.
 - Use the `StartOpen`, `IsAlwaysOpen`, and `CloseOnEscape` flags to control window behavior.

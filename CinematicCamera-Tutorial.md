@@ -6,7 +6,7 @@
 
 ---
 
-## 1. What is CinematicCamera?
+## What is CinematicCamera?
 
 - Moves the main camera along a spline defined by a `SplineContainer`.
 - Supports adjustable speed, rotation smoothing, and optional look-at targets.
@@ -15,7 +15,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **Spline-Based Movement**: Follows a path defined by Unity's `SplineContainer` and `Spline`.
 - **Smooth Interpolation**: Gradually interpolates both position and rotation for cinematic feel.
@@ -25,7 +25,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Setting Up a Cinematic Camera
 1. Add the `CinematicCamera` component to a GameObject in your scene.
@@ -43,7 +43,7 @@ StartCoroutine(cinematicCamera.MoveToNextWaypoint(() => {
 
 ---
 
-## 4. Customization
+## Customization
 
 - **Speed**: Adjust `SpeedInUnitsPerSecond` for faster or slower camera movement.
 - **Rotation Smoothing**: Tune `RotationSmoothStart` and `RotationSmoothStrength` for desired cinematic effect.
@@ -52,7 +52,7 @@ StartCoroutine(cinematicCamera.MoveToNextWaypoint(() => {
 
 ---
 
-## 5. Best Practices
+## Best Practices
 
 - Use splines with smooth tangents for the best camera motion.
 - Reset the camera (`Reset()`) before starting a new cinematic.

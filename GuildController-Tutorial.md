@@ -6,7 +6,7 @@
 
 ---
 
-## 1. What is GuildController?
+## What is GuildController?
 
 - Inherits from `CharacterBehaviour` and implements `IGuildController`.
 - Tracks the character's guild ID, rank, and membership state.
@@ -16,7 +16,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **Guild Membership**: Tracks the character's guild ID and rank, and manages membership state.
 - **Event-Driven**: Exposes events for guild invites, member addition/removal, leaving, and results.
@@ -25,7 +25,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Adding GuildController to a Character
 - Attach `GuildController` to your character prefab (player or NPC).
@@ -43,7 +43,7 @@ guildController.OnReceiveGuildResult += (result) => { /* Show result message */ 
 
 ---
 
-## 4. Client/Server Synchronization
+## Client/Server Synchronization
 
 - **Broadcasts**: On the client, registers for guild-related broadcasts from the server.
 - **State Reset**: Handles guild state changes on character reset or respawn.
@@ -51,7 +51,7 @@ guildController.OnReceiveGuildResult += (result) => { /* Show result message */ 
 
 ---
 
-## 5. Best Practices
+## Best Practices
 
 - Use unique IDs for each guild and member to avoid conflicts.
 - Always clear/reset guild state on character respawn or state reset.
