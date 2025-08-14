@@ -1,5 +1,3 @@
-# UIServerSelect Tutorial
-
 ## Introduction
 
 `UIServerSelect` is a Unity UI component that manages the server selection screen in the FishMMO-Unity client. It displays a list of available servers, allows players to select and connect to a server, refresh the server list, and handles all related UI and network interactions. This tutorial explains its features, usage, extension points, and best practices for customizing the server selection workflow.
