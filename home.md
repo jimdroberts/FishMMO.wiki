@@ -2,7 +2,6 @@
 
 Welcome to the project wiki! Here you'll find an overview of the documentation and links to all the files organized by category.
 
----
     ## Client Systems
 
       - [CinematicCamera](https://github.com/jimdroberts/FishMMO/wiki/CinematicCamera)
