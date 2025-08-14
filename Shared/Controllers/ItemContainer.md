@@ -1,5 +1,3 @@
-# ItemContainer Tutorial
-
 ## Introduction
 
 `ItemContainer` is an abstract base class in FishMMO-Unity for managing collections of items, such as inventories, equipment, and banks. It provides a flexible, extensible system for slot and item management, supporting stacking, swapping, and event-driven updates for MMO-scale item systems.
