@@ -1,5 +1,3 @@
-# CharacterSystem Tutorial
-
 ## Introduction
 
 `CharacterSystem` is a core server-side component in FishMMO-Unity responsible for managing player characters, their state, and their interactions with the world. It handles character loading, saving, spawning, despawning, teleportation, and event broadcasting, ensuring all character data is synchronized between the server, database, and clients. This tutorial explains its features, usage, extension points, and best practices for integrating and customizing character management in your MMO server.
