@@ -1,5 +1,3 @@
-# AccountManager Tutorial
-
 ## Introduction
 
 `AccountManager` is a static server-side utility class in FishMMO-Unity that manages the mapping between network connections and account data. It is responsible for tracking which connections are associated with which accounts, handling encryption/session data, and supporting secure authentication flows. This tutorial explains its features, usage, extension points, and best practices for integrating and customizing account management in your server logic.
