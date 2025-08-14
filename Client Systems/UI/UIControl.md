@@ -1,5 +1,3 @@
-# UIControl Tutorial
-
 ## Introduction
 
 `UIControl` is the abstract base class for all UI elements in FishMMO-Unity. It provides a comprehensive foundation for window/panel management, including visibility, focus, input handling, drag-and-drop, and integration with the UIManager and input systems.
