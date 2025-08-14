@@ -1,5 +1,3 @@
-# BuffController Tutorial
-
 ## Introduction
 
 `BuffController` is a component in FishMMO-Unity that manages the application, ticking, and removal of buffs and debuffs for a character. It handles stacking, duration, network synchronization, and event-driven updates, providing a robust system for MMO-style status effects.
