@@ -1,5 +1,3 @@
-# AbilityController Tutorial
-
 ## Introduction
 
 `AbilityController` is a core component in FishMMO-Unity that manages all aspects of a character's abilities, including activation, queuing, cooldowns, known abilities, and network synchronization. It is designed to work with both player and NPC characters, providing a robust and extensible system for MMO-scale ability management.
