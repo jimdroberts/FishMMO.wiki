@@ -1,5 +1,3 @@
-# AchievementController Tutorial
-
 ## Introduction
 
 `AchievementController` is a component in FishMMO-Unity that manages a character's achievements, including progress tracking, tier advancement, and event handling. It provides a robust system for awarding, updating, and synchronizing achievements between the server and clients.
