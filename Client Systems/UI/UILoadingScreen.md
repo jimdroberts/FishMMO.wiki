@@ -1,5 +1,3 @@
-# UILoadingScreen Tutorial
-
 ## Introduction
 
 `UILoadingScreen` is a UI control in FishMMO-Unity that displays a loading screen with a progress bar and background image during scene transitions, reconnects, or other loading operations. It integrates with the network and scene management systems to provide real-time feedback to the player.
