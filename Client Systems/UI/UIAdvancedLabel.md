@@ -1,5 +1,3 @@
-# UIAdvancedLabel Tutorial
-
 ## Introduction
 
 `UIAdvancedLabel` is a flexible, animated label component in FishMMO-Unity for displaying advanced on-screen text effects. It supports fading, movement, bouncing, and custom styling, making it ideal for notifications, damage numbers, floating text, and more.
