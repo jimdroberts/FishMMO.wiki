@@ -1,5 +1,3 @@
-# ObjectSpawner Tutorial
-
 ## Introduction
 
 `ObjectSpawner` is a powerful component in FishMMO-Unity for managing the spawning and respawning of networked objects in the game world. It supports various spawn types, respawn conditions, object pooling, and integrates tightly with Unity and FishNet networking.
