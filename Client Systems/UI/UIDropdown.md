@@ -1,12 +1,10 @@
-# UIDropdown Tutorial
-
 ## Introduction
 
 `UIDropdown` is a flexible dropdown UI control in FishMMO-Unity that allows you to dynamically add buttons and toggles to a context menu or dropdown panel. It supports custom callbacks, automatic cleanup, and integrates with the UIControl and UIManager systems for consistent MMO UI behavior.
 
 ---
 
-## 1. What is UIDropdown?
+## What is UIDropdown?
 
 - Inherits from `UIControl` and provides a context menu or dropdown panel.
 - Supports adding buttons and toggles at runtime, each with their own callback.
@@ -15,7 +13,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **Dynamic Button/Toggle Creation**: Add buttons and toggles with custom names and callbacks.
 - **Automatic Cleanup**: Destroys all buttons/toggles and removes listeners when hidden.
@@ -25,7 +23,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Showing the Dropdown
 ```csharp
@@ -48,7 +46,7 @@ uiDropdown.AddToggle("Enable", isOn => Debug.Log($"Toggle is now: {isOn}"));
 
 ---
 
-## 4. Customization
+## Customization
 
 - Assign custom button and toggle prefabs for different styles.
 - Extend or override methods for custom dropdown logic or appearance.
@@ -56,7 +54,7 @@ uiDropdown.AddToggle("Enable", isOn => Debug.Log($"Toggle is now: {isOn}"));
 
 ---
 
-## 5. Best Practices
+## Best Practices
 
 - Always use prefabs for buttons and toggles to ensure consistent styling.
 - Use focus and cleanup logic to prevent memory leaks or stale UI.
