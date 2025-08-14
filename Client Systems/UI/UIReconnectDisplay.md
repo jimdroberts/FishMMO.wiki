@@ -1,12 +1,10 @@
-# UIReconnectDisplay Tutorial
-
 ## Introduction
 
 `UIReconnectDisplay` is a UI control in FishMMO-Unity that provides feedback and controls to the player during network reconnect attempts. It displays the current attempt count, allows the user to cancel reconnecting, and integrates with the client/network systems for seamless MMO experience.
 
 ---
 
-## 1. What is UIReconnectDisplay?
+## What is UIReconnectDisplay?
 
 - Inherits from `UIControl` and provides a modal overlay during reconnect attempts.
 - Shows the current reconnect attempt and total allowed attempts.
@@ -15,7 +13,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **Attempt Counter**: Displays the current and maximum reconnect attempts.
 - **Cancel Button**: Allows the user to cancel reconnecting and return to login.
@@ -25,7 +23,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Automatic Usage
 - The reconnect display will show/hide automatically during reconnect attempts if properly hooked up in the UI and client systems.
@@ -41,7 +39,7 @@ uiReconnectDisplay.Hide();  // Hide reconnect UI
 
 ---
 
-## 4. Customization
+## Customization
 
 - Assign custom button and label references in the inspector for your UI prefab.
 - Extend or override event handlers for custom reconnect logic or UI feedback.
@@ -49,7 +47,7 @@ uiReconnectDisplay.Hide();  // Hide reconnect UI
 
 ---
 
-## 5. Best Practices
+## Best Practices
 
 - Integrate with your client/network manager for seamless reconnect feedback.
 - Use clear, user-friendly messages for attempt counts and errors.
