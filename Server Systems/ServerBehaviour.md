@@ -1,5 +1,3 @@
-# ServerBehaviour Tutorial
-
 ## Introduction
 
 The `ServerBehaviour` is the abstract base class for all server-side behaviours in the FishMMO-Unity server architecture. It provides a standardized framework for registration, initialization, lifecycle management, and global access to server systems, ensuring consistent and reliable operation of all server components.
