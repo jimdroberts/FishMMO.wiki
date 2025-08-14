@@ -1,6 +1,6 @@
 ## Introduction
 
-`MainBootstrapSystem` is the central entry point for initializing, configuring, and gracefully shutting down your FishMMO-Unity project. It extends `BootstrapSystem` and adds advanced features such as version management, logging configuration, and robust shutdown handling. This tutorial will walk you through its purpose, setup, and customization.
+`MainBootstrapSystem` is the central entry point for initializing, configuring, and gracefully shutting down your FishMMO-Unity project. It extends `BootstrapSystem` and adds advanced features such as version management, logging configuration, and robust shutdown handling. This page will walk you through its purpose, setup, and customization.
 
 ---
 
