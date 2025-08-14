@@ -1,5 +1,3 @@
-# UIBank Tutorial
-
 ## Introduction
 
 `UIBank` is a Unity UI component that manages the bank inventory interface in the FishMMO-Unity client. It displays the player's bank slots, updates item displays in real time, and integrates with the character's bank controller. This tutorial explains its features, usage, extension points, and best practices for customizing the bank UI.
