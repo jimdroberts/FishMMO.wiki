@@ -1,6 +1,6 @@
 ## Introduction
 
-The `BootstrapSystem` is a foundational class in FishMMO-Unity for managing the startup sequence of your game. It handles loading assets and scenes, tracking progress, and coordinating initialization across multiple scenes and platforms. This tutorial will guide you through understanding, configuring, and extending the `BootstrapSystem` for your own project.
+The `BootstrapSystem` is a foundational class in FishMMO-Unity for managing the startup sequence of your game. It handles loading assets and scenes, tracking progress, and coordinating initialization across multiple scenes and platforms. This page will guide you through understanding, configuring, and extending the `BootstrapSystem` for your own project.
 
 ---
 
