@@ -1,5 +1,3 @@
-# UIDialogBox Tutorial
-
 ## Introduction
 
 `UIDialogBox` is a reusable dialog UI control in FishMMO-Unity for displaying prompts, confirmations, and alerts to the user. It supports Accept and Cancel/Close actions, customizable button labels, and integrates with the UIControl and UIManager systems for consistent MMO UI behavior.
