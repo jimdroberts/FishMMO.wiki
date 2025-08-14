@@ -1,6 +1,6 @@
 ## Introduction
 
-`LoginServerSystem` is a server-side component in FishMMO-Unity responsible for managing the login server's presence and heartbeat in the database. It ensures the login server is registered, tracks its connection state, and periodically updates the database to indicate server activity. This tutorial explains its features, usage, extension points, and best practices for integrating and customizing login server management in your MMO infrastructure.
+`LoginServerSystem` is a server-side component in FishMMO-Unity responsible for managing the login server's presence and heartbeat in the database. It ensures the login server is registered, tracks its connection state, and periodically updates the database to indicate server activity. This page explains its features, usage, extension points, and best practices for integrating and customizing login server management in your MMO infrastructure.
 
 ---
 
