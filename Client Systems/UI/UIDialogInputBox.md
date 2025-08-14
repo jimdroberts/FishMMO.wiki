@@ -4,7 +4,7 @@
 
 ---
 
-## 1. What is UIDialogInputBox?
+## What is UIDialogInputBox?
 
 - Inherits from `UIControl` and provides a modal dialog with a prompt and input field.
 - Displays a label for the prompt and a TMP input field for user text entry.
@@ -13,7 +13,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **Prompt Label**: Shows a custom message or question to the user.
 - **TMP Input Field**: Collects user text input, with validation for non-empty input.
@@ -23,7 +23,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Opening the Dialog
 ```csharp
@@ -40,7 +40,7 @@ uiDialogInputBox.Open(
 
 ---
 
-## 4. Customization
+## Customization
 
 - Set the prompt label and input field in the inspector for your UI prefab.
 - Extend or override methods for custom validation or UI feedback.
@@ -48,7 +48,7 @@ uiDialogInputBox.Open(
 
 ---
 
-## 5. Best Practices
+## Best Practices
 
 - Always clear callbacks and input state on close to avoid memory leaks.
 - Use input validation in the Accept callback for more complex requirements.
