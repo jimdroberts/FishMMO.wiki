@@ -24,7 +24,7 @@ def generate_home_page():
         
         # Process each directory
         for directory in directories:
-            process_directory(directory, f, 0)
+            process_directory(directory, f, 2)  # Start with depth = 2 for first-level headers
 
     print("Home page generated successfully!")
 
@@ -36,33 +36,36 @@ def process_directory(directory, file_handle, depth):
         print(f"Warning: Directory '{directory}' does not exist!")
         return
 
-    # Add a category title for each directory
+    # Write the main directory header (for top-level directories)
     file_handle.write(f"{'  ' * depth}## {directory}\n\n")
 
-    # Walk through the directory and process markdown files
-    for root, dirs, files in os.walk(directory):
-        # This will add subdirectories under the parent directory heading
-        # Calculate the depth of the subdirectories and generate a proper indentation
-        relative_path = os.path.relpath(root, directory)
-        subdirectory_depth = relative_path.count(os.sep)
+    # Process files and subdirectories inside the main directory
+    for item in os.listdir(directory):
+        item_path = os.path.join(directory, item)
 
-        for file in files:
-            if file.endswith(".md") and file.lower() != "home.md":
-                file_path = os.path.join(root, file)
-                clean_file_name = file.replace('-Tutorial', '')  # Strip '-Tutorial' from filename
-                
-                # Rename the file by stripping '-Tutorial' if necessary
-                new_file_path = os.path.join(root, clean_file_name)
-                if new_file_path != file_path:
-                    os.rename(file_path, new_file_path)
-                    print(f"Renamed '{file_path}' to '{new_file_path}'")
+        if os.path.isdir(item_path):
+            # Process subdirectories recursively (increasing depth)
+            process_directory(item_path, file_handle, depth + 1)
+        elif item.endswith(".md") and item.lower() != "home.md":
+            # Process markdown files
+            process_markdown_file(item, item_path, file_handle, depth + 1)
 
-                # Generate the GitHub wiki URL (with just the filename)
-                clean_name_without_extension = os.path.splitext(clean_file_name)[0]  # Remove the '.md' extension
-                wiki_url = f"https://github.com/{github_username}/{repository_name}/wiki/{clean_name_without_extension}"
+def process_markdown_file(file_name, file_path, file_handle, depth):
+    # Strip '-Tutorial' from filename if it exists
+    clean_file_name = file_name.replace('-Tutorial', '')
 
-                # Write markdown link to the file (GitHub Wiki formatted link)
-                file_handle.write(f"{'  ' * (depth + subdirectory_depth)}- [{clean_name_without_extension}]({wiki_url})\n")
+    # Rename the file by stripping '-Tutorial' if necessary
+    new_file_path = os.path.join(os.path.dirname(file_path), clean_file_name)
+    if new_file_path != file_path:
+        os.rename(file_path, new_file_path)
+        print(f"Renamed '{file_path}' to '{new_file_path}'")
+
+    # Generate the GitHub wiki URL (with just the filename)
+    clean_name_without_extension = os.path.splitext(clean_file_name)[0]  # Remove the '.md' extension
+    wiki_url = f"https://github.com/{github_username}/{repository_name}/wiki/{clean_name_without_extension}"
+
+    # Write markdown link to the file (GitHub Wiki formatted link)
+    file_handle.write(f"{'  ' * depth}- [{clean_name_without_extension}]({wiki_url})\n")
 
 if __name__ == "__main__":
     generate_home_page()
