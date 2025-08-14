@@ -1,5 +1,3 @@
-# UIPetControl Tutorial
-
 ## Introduction
 
 `UIPetControl` is a Unity UI component that manages the player's pet interface in the FishMMO-Unity client. It displays pet information, health, and provides UI for pet commands such as follow, stay, summon, and release. This tutorial explains its features, usage, extension points, and best practices for customizing the pet control UI.
