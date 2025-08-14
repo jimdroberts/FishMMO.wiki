@@ -1,6 +1,6 @@
 ## Introduction
 
-`CharacterSelectSystem` is a server-side component in FishMMO-Unity responsible for handling character selection, listing, and deletion requests from clients. It manages the retrieval and update of character data, enforces account ownership, and coordinates the transition from character selection to world server connection. This tutorial explains its features, usage, extension points, and best practices for integrating and customizing character selection logic in your MMO server.
+`CharacterSelectSystem` is a server-side component in FishMMO-Unity responsible for handling character selection, listing, and deletion requests from clients. It manages the retrieval and update of character data, enforces account ownership, and coordinates the transition from character selection to world server connection. This page explains its features, usage, extension points, and best practices for integrating and customizing character selection logic in your MMO server.
 
 ---
 
