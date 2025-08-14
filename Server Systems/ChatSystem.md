@@ -1,5 +1,3 @@
-# ChatSystem Tutorial
-
 ## Introduction
 
 `ChatSystem` is a server-side component in FishMMO-Unity responsible for managing in-game chat, including message broadcasting, rate limiting, channel handling, and database synchronization. It processes chat messages from clients, polls the database for new messages, and ensures all chat activity is distributed to the appropriate players and channels. This tutorial explains its features, usage, extension points, and best practices for integrating and customizing chat logic in your MMO server.
