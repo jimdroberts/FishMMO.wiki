@@ -1,5 +1,3 @@
-# SceneBoundary Tutorial
-
 ## Introduction
 
 The `SceneBoundary` component in FishMMO-Unity is a MonoBehaviour used to define and visualize simple, box-shaped boundaries within a scene. It provides both runtime boundary data and editor gizmo visualization, making it easy to set up and debug playable areas or restricted zones in any scene.
