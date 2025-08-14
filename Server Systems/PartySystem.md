@@ -1,5 +1,3 @@
-# PartySystem Tutorial
-
 ## Introduction
 
 `PartySystem` is a server-side component in FishMMO-Unity responsible for managing parties, including creation, invitations, membership, ranks, and updates. It handles all party-related broadcasts, synchronizes party data with the database, and ensures real-time updates for all online members. This tutorial explains its features, usage, extension points, and best practices for integrating and customizing party logic in your MMO server.
