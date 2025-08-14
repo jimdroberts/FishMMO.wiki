@@ -1,5 +1,3 @@
-# CharacterBehaviour Tutorial
-
 ## Introduction
 
 `CharacterBehaviour` is an abstract base class in FishMMO-Unity for creating modular, network-aware components that attach to character entities. It provides a structured way to manage initialization, registration, and lifecycle events for character logic, and is designed to work seamlessly with both client and server code using FishNet networking.
