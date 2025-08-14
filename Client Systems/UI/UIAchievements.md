@@ -1,5 +1,3 @@
-# UIAchievements Tutorial
-
 ## Introduction
 
 `UIAchievements` is a Unity UI component that manages the achievements interface in the FishMMO-Unity client. It displays achievement categories and individual achievements, updates progress in real time, and integrates with the character's achievement controller. This tutorial explains its features, usage, extension points, and best practices for customizing the achievements UI.
