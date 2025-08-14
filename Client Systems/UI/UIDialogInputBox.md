@@ -1,5 +1,3 @@
-# UIDialogInputBox Tutorial
-
 ## Introduction
 
 `UIDialogInputBox` is a reusable dialog UI control in FishMMO-Unity that prompts the user for text input, with Accept and Cancel actions. It is ideal for name entry, chat, confirmation dialogs, or any scenario where you need to collect a string from the player.
