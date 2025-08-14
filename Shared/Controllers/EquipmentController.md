@@ -1,5 +1,3 @@
-# EquipmentController Tutorial
-
 ## Introduction
 
 `EquipmentController` is a component in FishMMO-Unity that manages a character's equipment slots, handling equip/unequip logic, slot management, and network synchronization. It provides a robust, event-driven system for MMO-style equipment management, supporting client-server updates and integration with other item systems.
