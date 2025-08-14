@@ -1,6 +1,6 @@
 ## Introduction
 
-`FriendSystem` is a server-side component in FishMMO-Unity responsible for managing player friend lists, including adding and removing friends, validating requests, and synchronizing changes with the database and client. It ensures friend actions are secure, prevents invalid operations, and keeps the player's friend list up to date. This tutorial explains its features, usage, extension points, and best practices for integrating and customizing friend management in your MMO server.
+`FriendSystem` is a server-side component in FishMMO-Unity responsible for managing player friend lists, including adding and removing friends, validating requests, and synchronizing changes with the database and client. It ensures friend actions are secure, prevents invalid operations, and keeps the player's friend list up to date. This page explains its features, usage, extension points, and best practices for integrating and customizing friend management in your MMO server.
 
 ---
 
