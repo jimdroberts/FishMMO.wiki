@@ -1,5 +1,3 @@
-# CharacterDamageController Tutorial
-
 ## Introduction
 
 `CharacterDamageController` is a component in FishMMO-Unity that manages all aspects of damage, healing, and death for a character. It handles health resource management, applies resistances, triggers achievements, and coordinates kill/death logic, making it a central part of combat and survivability systems.
