@@ -1,5 +1,3 @@
-# KickRequestSystem Tutorial
-
 ## Introduction
 
 The `KickRequestSystem` is a server-side component in FishMMO-Unity responsible for processing kick requests from the database and disconnecting player accounts as needed. It periodically polls the database for new kick requests, sets affected accounts offline, and ensures that connections are properly terminated across the server cluster.
