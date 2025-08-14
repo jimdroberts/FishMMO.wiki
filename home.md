@@ -5,10 +5,10 @@ Welcome to the project wiki! Here you'll find an overview of the documentation a
 ---
 ## Client Systems
 
-- [CinematicCamera.md](Client Systems/CinematicCamera.md)
-- [ClientNamingSystem.md](Client Systems/ClientNamingSystem.md)
-- [InputManager.md](Client Systems/InputManager.md)
-- [Cached3DLabel-LabelMaker.md](Client Systems/UI/Cached3DLabel-LabelMaker.md)
+- [CinematicCamera](Client Systems/CinematicCamera.md)
+- [ClientNamingSystem.](Client Systems/ClientNamingSystem.md)
+- [InputManager](Client Systems/InputManager.md)
+- [Cached3DLabel-LabelMaker](Client Systems/UI/Cached3DLabel-LabelMaker.md)
 - [CanvasCrawler.md](Client Systems/UI/CanvasCrawler.md)
 - [UIAbilities.md](Client Systems/UI/UIAbilities.md)
 - [UIAbilityCraft.md](Client Systems/UI/UIAbilityCraft.md)
