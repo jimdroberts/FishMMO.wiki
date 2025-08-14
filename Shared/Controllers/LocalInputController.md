@@ -1,5 +1,3 @@
-# LocalInputController Tutorial
-
 ## Introduction
 
 `LocalInputController` is a client-side component in FishMMO-Unity that manages all local player input, including movement, camera control, UI toggling, and interaction. It bridges Unity's input system, the MMO's UI, and the character's movement/ability systems for a seamless player experience.
