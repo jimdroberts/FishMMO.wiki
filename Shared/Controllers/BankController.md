@@ -1,5 +1,3 @@
-# BankController Tutorial
-
 ## Introduction
 
 `BankController` is a component in FishMMO-Unity that manages a character's bank inventory, including currency and item slots. It provides a robust, event-driven system for MMO-style bank management, supporting client-server updates and integration with other item systems.
