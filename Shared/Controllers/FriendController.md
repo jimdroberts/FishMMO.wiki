@@ -1,5 +1,3 @@
-# FriendController Tutorial
-
 ## Introduction
 
 `FriendController` is a component in FishMMO-Unity that manages a character's friend list, including adding, removing, and synchronizing friends across the network. It provides a simple, event-driven system for MMO-style social features.
