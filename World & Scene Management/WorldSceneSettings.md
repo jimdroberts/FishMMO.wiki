@@ -1,5 +1,3 @@
-# WorldSceneSettings Tutorial
-
 ## Introduction
 
 The `WorldSceneSettings` component in FishMMO-Unity is a flexible MonoBehaviour for configuring scene-specific settings such as client limits, transition visuals, day/night cycles, and object activations. It enables designers and developers to control the environment, visuals, and gameplay experience for each world scene in the MMO.
