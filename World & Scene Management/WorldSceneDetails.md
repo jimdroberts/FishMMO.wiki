@@ -1,5 +1,3 @@
-# WorldSceneDetails Tutorial
-
 ## Introduction
 
 The `WorldSceneDetails` class in FishMMO-Unity is a serializable data structure that encapsulates configuration details for a game scene. It provides a flexible way to define client limits, transition visuals, spawn and respawn positions, teleporters, and scene boundaries, supporting both design-time and runtime scene management.
