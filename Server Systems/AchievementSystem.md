@@ -1,6 +1,6 @@
 ## Introduction
 
-`AchievementSystem` is a server-side component in FishMMO-Unity responsible for managing player achievements, handling updates and completions, and distributing rewards. It listens for achievement events, updates the database, and broadcasts changes and rewards to the player client. This tutorial explains its features, usage, extension points, and best practices for integrating and customizing achievement logic in your MMO server.
+`AchievementSystem` is a server-side component in FishMMO-Unity responsible for managing player achievements, handling updates and completions, and distributing rewards. It listens for achievement events, updates the database, and broadcasts changes and rewards to the player client. This page explains its features, usage, extension points, and best practices for integrating and customizing achievement logic in your MMO server.
 
 ---
 
