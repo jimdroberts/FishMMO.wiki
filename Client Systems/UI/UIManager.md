@@ -1,5 +1,3 @@
-# UIManager Tutorial
-
 ## Introduction
 
 `UIManager` is a static utility class in FishMMO-Unity that centralizes the management of all UI controls. It provides registration, visibility toggling, focus management, and integration with gameplay and input systems, making it easy to build and maintain complex MMO user interfaces.
