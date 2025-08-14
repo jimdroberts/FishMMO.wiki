@@ -1,5 +1,3 @@
-# HotkeySystem Tutorial
-
 ## Introduction
 
 `HotkeySystem` is a server-side component in FishMMO-Unity responsible for managing player hotkeys, including setting and updating hotkey assignments for abilities, items, or actions. It processes hotkey broadcasts from clients, validates input, and updates the player's hotkey data accordingly. This tutorial explains its features, usage, extension points, and best practices for integrating and customizing hotkey management in your MMO server.
