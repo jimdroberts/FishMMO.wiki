@@ -1,6 +1,6 @@
 ## Introduction
 
-`NamingSystem` is a server-side component in FishMMO-Unity responsible for resolving names and IDs for characters and guilds. It handles client requests to look up names by ID or IDs by name, checks local caches, and falls back to database queries as needed. This tutorial explains its features, usage, extension points, and best practices for integrating and customizing naming resolution in your MMO server.
+`NamingSystem` is a server-side component in FishMMO-Unity responsible for resolving names and IDs for characters and guilds. It handles client requests to look up names by ID or IDs by name, checks local caches, and falls back to database queries as needed. This page explains its features, usage, extension points, and best practices for integrating and customizing naming resolution in your MMO server.
 
 ---
 
