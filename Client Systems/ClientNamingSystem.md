@@ -1,5 +1,3 @@
-# ClientNamingSystem Tutorial
-
 ## Introduction
 
 `ClientNamingSystem` is a static utility in FishMMO-Unity that manages the mapping between unique IDs and names for characters and objects on the client. It handles network requests and caching for name/ID lookups, enabling efficient and user-friendly display of names in the MMO client.
