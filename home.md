@@ -4,13 +4,14 @@ Welcome to the project wiki! Here you'll find an overview of the documentation a
 
 ## Client Systems
 
-      - [CinematicCamera](https://github.com/jimdroberts/FishMMO/wiki/CinematicCamera)
-      - [ClientNamingSystem](https://github.com/jimdroberts/FishMMO/wiki/ClientNamingSystem)
-      - [InputManager](https://github.com/jimdroberts/FishMMO/wiki/InputManager)
-      ### Client Systems\UI
+[CinematicCamera](https://github.com/jimdroberts/FishMMO/wiki/CinematicCamera)
+[ClientNamingSystem](https://github.com/jimdroberts/FishMMO/wiki/ClientNamingSystem)
+[InputManager](https://github.com/jimdroberts/FishMMO/wiki/InputManager)
 
-        - [Cached3DLabel-LabelMaker](https://github.com/jimdroberts/FishMMO/wiki/Cached3DLabel-LabelMaker)
-        - [CanvasCrawler](https://github.com/jimdroberts/FishMMO/wiki/CanvasCrawler)
+### Client Systems\UI
+
+[Cached3DLabel-LabelMaker](https://github.com/jimdroberts/FishMMO/wiki/Cached3DLabel-LabelMaker)
+[CanvasCrawler](https://github.com/jimdroberts/FishMMO/wiki/CanvasCrawler)
         - [UIAbilities](https://github.com/jimdroberts/FishMMO/wiki/UIAbilities)
         - [UIAbilityCraft](https://github.com/jimdroberts/FishMMO/wiki/UIAbilityCraft)
         - [UIAchievements](https://github.com/jimdroberts/FishMMO/wiki/UIAchievements)
