@@ -1,5 +1,3 @@
-# UIDragObject Tutorial
-
 ## Introduction
 
 `UIDragObject` is a Unity UI component in FishMMO-Unity that manages the visual feedback and logic for dragging UI elements, such as items or skills, within the game's interface. It handles the display of the dragged icon, tracks the reference data, and manages drop logic for inventory and other draggable objects. This tutorial explains its features, usage, extension points, and best practices for integrating and customizing drag-and-drop UI in your project.
