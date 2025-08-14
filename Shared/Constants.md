@@ -1,5 +1,3 @@
-# Constants Tutorial
-
 ## Introduction
 
 The `Constants` class in FishMMO-Unity is a static utility class that centralizes important configuration values, validation rules, and utility methods used throughout the project. This tutorial will help you understand its structure, how to use it, and how to extend it for your own needs.
