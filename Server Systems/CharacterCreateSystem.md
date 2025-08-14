@@ -1,5 +1,3 @@
-# CharacterCreateSystem Tutorial
-
 ## Introduction
 
 `CharacterCreateSystem` is a server-side component in FishMMO-Unity responsible for handling character creation requests from clients. It validates input, manages initial character data (attributes, inventory, equipment, abilities, factions), and ensures new characters are created securely and consistently in the database. This tutorial explains its features, usage, extension points, and best practices for integrating and customizing character creation logic in your MMO server.
