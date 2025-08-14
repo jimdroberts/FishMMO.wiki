@@ -1,6 +1,6 @@
 ## Introduction
 
-`ServerSelectSystem` is a server-side component in FishMMO-Unity responsible for handling world server list requests from clients. It queries the database for available world servers, applies idle timeout filtering, and broadcasts the list to clients for server selection. This tutorial explains its features, usage, extension points, and best practices for integrating and customizing server selection logic in your MMO infrastructure.
+`ServerSelectSystem` is a server-side component in FishMMO-Unity responsible for handling world server list requests from clients. It queries the database for available world servers, applies idle timeout filtering, and broadcasts the list to clients for server selection. This page explains its features, usage, extension points, and best practices for integrating and customizing server selection logic in your MMO infrastructure.
 
 ---
 
