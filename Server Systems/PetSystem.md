@@ -1,6 +1,6 @@
 ## Introduction
 
-`PetSystem` is a server-side component in FishMMO-Unity responsible for managing pet-related gameplay, including summoning, following, staying, releasing, and persistence. It handles pet broadcasts from clients, manages pet AI, and synchronizes pet state with the database and player characters. This tutorial explains its features, usage, extension points, and best practices for integrating and customizing pet logic in your MMO server.
+`PetSystem` is a server-side component in FishMMO-Unity responsible for managing pet-related gameplay, including summoning, following, staying, releasing, and persistence. It handles pet broadcasts from clients, manages pet AI, and synchronizes pet state with the database and player characters. This page explains its features, usage, extension points, and best practices for integrating and customizing pet logic in your MMO server.
 
 ---
 
