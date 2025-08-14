@@ -1,5 +1,3 @@
-# UITooltip Tutorial
-
 ## Introduction
 
 `UITooltip` is a Unity UI component in FishMMO-Unity that displays contextual information near the mouse cursor, such as item descriptions, ability details, or other helpful hints. It follows the mouse, automatically adjusts its position to stay on screen, and provides a simple interface for opening and closing tooltips. This tutorial explains its features, usage, extension points, and best practices for integrating and customizing tooltips in your project.
