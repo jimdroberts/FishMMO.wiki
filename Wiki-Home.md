@@ -8,7 +8,7 @@ This is the home page for the FishMMO wiki. Below are the links to all available
 
 ## Client Systems/UI
 
-- [Cached3DLabel-LabelMaker](https://github.com/jimdroberts/FishMMO/wiki/Cached3DLabel-LabelMaker)
+- [Cached3DLabel & LabelMaker](https://github.com/jimdroberts/FishMMO/wiki/Cached3DLabel & LabelMaker)
 - [CanvasCrawler](https://github.com/jimdroberts/FishMMO/wiki/CanvasCrawler)
 - [UIAbilities](https://github.com/jimdroberts/FishMMO/wiki/UIAbilities)
 - [UIAbilityCraft](https://github.com/jimdroberts/FishMMO/wiki/UIAbilityCraft)
