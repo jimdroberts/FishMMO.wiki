@@ -1,6 +1,6 @@
 ## Introduction
 
-`AccountCreationSystem` is a server-side component in FishMMO-Unity responsible for handling account creation requests from clients. It manages the secure reception, decryption, validation, and database insertion of new account credentials, and communicates the result back to the client. This tutorial explains its features, usage, extension points, and best practices for integrating and customizing account creation logic in your MMO server.
+`AccountCreationSystem` is a server-side component in FishMMO-Unity responsible for handling account creation requests from clients. It manages the secure reception, decryption, validation, and database insertion of new account credentials, and communicates the result back to the client. This page explains its features, usage, extension points, and best practices for integrating and customizing account creation logic in your MMO server.
 
 ---
 
