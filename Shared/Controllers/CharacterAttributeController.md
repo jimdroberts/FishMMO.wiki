@@ -1,5 +1,3 @@
-# CharacterAttributeController Tutorial
-
 ## Introduction
 
 `CharacterAttributeController` is a component in FishMMO-Unity that manages all character attributes and resource attributes (such as health, mana, stamina). It handles initialization, updates, dependencies, regeneration, and network synchronization, providing a flexible and extensible system for RPG-style stats.
