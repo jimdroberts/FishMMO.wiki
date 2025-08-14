@@ -12,18 +12,14 @@ def generate_wiki_home(directory, repo_url):
         for file in files:
             # Check if the file is a Markdown file
             if file.endswith('.md'):
-                # Get the relative path of the file and create a proper link for GitHub Wiki
-                file_path = os.path.relpath(os.path.join(root, file), directory)
-                link = file_path.replace(os.sep, '/')
+                # Get the file name without the directory path and the .md extension
+                file_name = os.path.splitext(file)[0]
                 
-                # Remove the .md extension from the file name
-                link_without_md = link[:-3] if link.endswith('.md') else link
-                
-                # Create the full GitHub wiki URL
-                wiki_link = base_wiki_url + link_without_md
+                # Create the full GitHub wiki URL (using just the file name)
+                wiki_link = base_wiki_url + file_name
                 
                 # Add a markdown link to the home.md content
-                home_md_content += f"- [{link_without_md}]({wiki_link})\n"
+                home_md_content += f"- [{file_name}]({wiki_link})\n"
 
     # Write the content to home.md
     home_md_path = os.path.join(directory, "home.md")
