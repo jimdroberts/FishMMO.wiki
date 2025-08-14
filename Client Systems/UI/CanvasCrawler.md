@@ -1,5 +1,3 @@
-# CanvasCrawler Tutorial
-
 ## Introduction
 
 `CanvasCrawler` is a utility MonoBehaviour in FishMMO-Unity that automates the process of applying consistent UI settings (such as colors, fonts, and layout) across all UI components in a Unity Canvas. It supports configuration-driven theming and extensible per-component settings, making it easy to maintain a unified look and feel for your MMO's UI.
