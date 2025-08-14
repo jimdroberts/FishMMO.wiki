@@ -2,12 +2,12 @@
 
 Welcome to the project wiki! Here you'll find an overview of the documentation and links to all the files organized by category.
 
-    ## Client Systems
+## Client Systems
 
       - [CinematicCamera](https://github.com/jimdroberts/FishMMO/wiki/CinematicCamera)
       - [ClientNamingSystem](https://github.com/jimdroberts/FishMMO/wiki/ClientNamingSystem)
       - [InputManager](https://github.com/jimdroberts/FishMMO/wiki/InputManager)
-      ## Client Systems\UI
+      ### Client Systems\UI
 
         - [Cached3DLabel-LabelMaker](https://github.com/jimdroberts/FishMMO/wiki/Cached3DLabel-LabelMaker)
         - [CanvasCrawler](https://github.com/jimdroberts/FishMMO/wiki/CanvasCrawler)
