@@ -1,5 +1,3 @@
-# FactionSystem Tutorial
-
 ## Introduction
 
 `FactionSystem` is a server-side component in FishMMO-Unity responsible for managing player faction updates and broadcasting changes to clients. It listens for faction update events, updates the database, and ensures that players are notified of changes to their faction standings. This tutorial explains its features, usage, extension points, and best practices for integrating and customizing faction logic in your MMO server.
