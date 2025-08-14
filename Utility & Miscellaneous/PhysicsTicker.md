@@ -1,5 +1,3 @@
-# PhysicsTicker Tutorial
-
 ## Introduction
 
 The `PhysicsTicker` is a server-side Unity component in FishMMO-Unity that handles ticking (advancing) the physics simulation for a specific `PhysicsScene` using FishNet's `TimeManager` events. It enables manual, deterministic control over physics simulation in multi-scene MMO server environments, ensuring that each scene's physics are updated in sync with the server's simulation loop.
