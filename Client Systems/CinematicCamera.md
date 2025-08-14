@@ -1,5 +1,3 @@
-# CinematicCamera Tutorial
-
 ## Introduction
 
 `CinematicCamera` is a Unity MonoBehaviour in FishMMO-Unity that moves the camera along a spline path for cinematic effects, such as cutscenes, intros, or dramatic transitions. It supports smooth position and rotation interpolation, optional look-at targets, and user input to skip cinematics.
