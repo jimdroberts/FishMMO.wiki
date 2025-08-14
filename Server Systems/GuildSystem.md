@@ -1,6 +1,6 @@
 ## Introduction
 
-`GuildSystem` is a server-side component in FishMMO-Unity responsible for managing guilds, including creation, invitations, membership, ranks, and updates. It handles all guild-related broadcasts, synchronizes guild data with the database, and ensures real-time updates for all online members. This tutorial explains its features, usage, extension points, and best practices for integrating and customizing guild logic in your MMO server.
+`GuildSystem` is a server-side component in FishMMO-Unity responsible for managing guilds, including creation, invitations, membership, ranks, and updates. It handles all guild-related broadcasts, synchronizes guild data with the database, and ensures real-time updates for all online members. This page explains its features, usage, extension points, and best practices for integrating and customizing guild logic in your MMO server.
 
 ---
 
