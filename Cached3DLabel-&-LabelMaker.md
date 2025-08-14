@@ -1,5 +1,3 @@
-# Cached3DLabel & LabelMaker Tutorial
-
 ## Introduction
 
 `Cached3DLabel` and `LabelMaker` work together in FishMMO-Unity to provide efficient, reusable 3D world-space labels (such as floating names, damage numbers, or notifications). They use pooling for performance and offer flexible display and caching options.
