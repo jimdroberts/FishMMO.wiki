@@ -4,7 +4,7 @@
 
 ---
 
-## 1. What is UIAdvancedLabel?
+## What is UIAdvancedLabel?
 
 - A MonoBehaviour that displays a label with advanced effects (fade, move, bounce) using Unity's GUI system.
 - Supports custom text, color, font, size, and animation parameters.
@@ -13,7 +13,7 @@
 
 ---
 
-## 2. Key Features
+## Key Features
 
 - **Fading**: Optionally fades the label in and out over its lifetime.
 - **Movement**: Optionally moves the label upward as it fades.
@@ -24,7 +24,7 @@
 
 ---
 
-## 3. Basic Usage
+## Basic Usage
 
 ### Creating a Label
 ```csharp
@@ -48,7 +48,7 @@ UIAdvancedLabel.Create(
 
 ---
 
-## 4. Customization
+## Customization
 
 - Adjust fade, movement, and bounce parameters for different effects.
 - Use different fonts, sizes, and colors for various label types (damage, healing, alerts, etc.).
@@ -56,7 +56,7 @@ UIAdvancedLabel.Create(
 
 ---
 
-## 5. Best Practices
+## Best Practices
 
 - Use for temporary, animated text (damage, XP, notifications, etc.).
 - Clean up labels by letting them auto-hide after their lifetime.
