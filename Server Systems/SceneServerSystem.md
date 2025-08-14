@@ -1,5 +1,3 @@
-# SceneServerSystem Tutorial
-
 ## Introduction
 
 The `SceneServerSystem` is a core server-side component in FishMMO-Unity responsible for managing the lifecycle, state, and database synchronization of world scenes on a dedicated scene server. It handles scene loading/unloading, tracks player presence, coordinates with the database, and ensures that scenes are available and up-to-date for player connections.
