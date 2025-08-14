@@ -1,5 +1,3 @@
-# InputManager Tutorial
-
 ## Introduction
 
 `InputManager` is a static utility class in FishMMO-Unity that centralizes and abstracts all game input handling. It provides a flexible layer over Unity's input system, supporting customizable key and axis mappings, mouse mode management, and integration with UI and gameplay systems.
