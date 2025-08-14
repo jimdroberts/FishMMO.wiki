@@ -1,5 +1,3 @@
-# FactionController Tutorial
-
 ## Introduction
 
 `FactionController` is a component in FishMMO-Unity that manages a character's faction standings, alliances, and hostilities. It tracks reputation with multiple factions, determines relationships (ally, neutral, enemy), and synchronizes faction data across the network, supporting complex MMO-style social and PvP systems.
