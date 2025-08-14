@@ -1,5 +1,3 @@
-# TargetController Tutorial
-
 ## Introduction
 
 `TargetController` is a component in FishMMO-Unity that manages targeting logic for a character. It handles raycasting, target selection, and provides events for UI and gameplay systems to react to target changes in real time.
