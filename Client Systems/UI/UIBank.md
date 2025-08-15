@@ -10,7 +10,7 @@ Client-side UI for the player's bank/storage interface. Responsibilities include
 ### Fields
 - **[SerializeField] private RectTransform bankWindowRoot**
 
-	Root container for the bank UI window/panel.
+	[small]Root container for the bank UI window/panel.[/small]
 
 - **[SerializeField] private GameObject itemSlotPrefab**
 
