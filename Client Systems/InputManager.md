@@ -1,49 +1,69 @@
-## Description
+## InputManager
 
-The `InputManager` is a static utility class in FishMMO-Unity that centralizes and abstracts all game input handling. It provides a flexible layer over Unity's input system, supporting customizable key and axis mappings, mouse mode management, and seamless integration with UI and gameplay systems. This allows for easy input remapping, configuration, and smooth transitions between gameplay and UI.
+### Description
+
+`InputManager` is a static utility class that centralizes and abstracts all game input handling for FishMMO-Unity. It provides a robust, flexible layer over Unity's input and event systems, supporting customizable virtual key and axis mappings, mouse mode management, and seamless integration with UI and gameplay. By using virtual key/axis names, it enables easy rebinding and configuration, and manages mouse visibility and lock state for smooth transitions between gameplay and UI. The class also supports persistent configuration and notifies subscribers of mouse mode changes.
 
 ---
 
 ## API Access
 
-### Fields
+### Fields & Properties
 
-#### The current mouse mode state (true if cursor is visible, false if locked).
-- `public static bool MouseMode`
+- `public static bool ForcedMouseMode { get; private set; }`  
+	Gets a value indicating whether the mouse cursor's visibility is currently being "forced" by an explicit call to `ToggleMouseMode(bool)`. When true, mouse mode may be locked in its current state.
 
-#### Event triggered when the mouse mode is toggled.
-- `public static event Action<bool> OnToggleMouseMode`
+- `public static bool MouseMode { get; set; }`  
+	Gets or sets the current mouse mode. When true, the cursor is visible and unlocked; when false, the cursor is hidden and locked to the center of the game window. Setting this property also manages UI interaction based on the mouse mode.
+
+### Events
+
+- `public static event System.Action<bool> OnToggleMouseMode`  
+	Invoked whenever the `MouseMode` property is toggled. Subscribers can listen to this event to react to changes in mouse visibility and lock state. The boolean parameter indicates the new state of `MouseMode` (true for visible/unlocked, false for hidden/locked).
 
 ### Methods
 
-#### Returns true if the specified virtual key is currently held down.
-- `public static bool GetKey(string keyName)`
+- `public static void ResetForcedMouseMode()`  
+	Resets the `ForcedMouseMode` flag to false, allowing the mouse mode to be toggled again via user input or other means.
 
-#### Returns true if the specified virtual key was pressed this frame.
-- `public static bool GetKeyDown(string keyName)`
+- `public static void ToggleMouseMode(bool forceMouseMode = false)`  
+	Toggles the `MouseMode` between visible/unlocked and hidden/locked. If `forceMouseMode` is true, sets `ForcedMouseMode` to true.
 
-#### Returns the value of the specified virtual axis.
-- `public static float GetAxis(string axisName)`
+- `public static void AddKey(string virtualKey, KeyCode keyCode)`  
+	Adds or updates a virtual key mapping. The custom string name (e.g., "Jump") is mapped to a Unity `KeyCode`.
 
-#### Adds or remaps a virtual key to a Unity KeyCode.
-- `public static void AddKey(string keyName, KeyCode keyCode)`
+- `public static KeyCode GetKeyCode(string virtualKey)`  
+	Retrieves the `KeyCode` currently mapped to a given virtual key. Returns `KeyCode.None` if not found.
 
-#### Adds or remaps a virtual axis to a Unity Input axis.
-- `public static void AddAxis(string axisName, string unityAxisName)`
+- `public static bool GetKey(string virtualKey)`  
+	Checks if a virtual key is currently being held down. Equivalent to `Input.GetKey(KeyCode)`.
 
-#### Toggles between gameplay (locked cursor) and UI (visible cursor) mouse modes.
-- `public static void ToggleMouseMode()`
+- `public static bool GetKeyDown(string virtualKey)`  
+	Checks if a virtual key was pressed down in the current frame. Equivalent to `Input.GetKeyDown(KeyCode)`.
+
+- `public static bool GetKeyUp(string virtualKey)`  
+	Checks if a virtual key was released in the current frame. Equivalent to `Input.GetKeyUp(KeyCode)`.
+
+- `public static void AddAxis(string virtualAxis, string unityAxis)`  
+	Adds or updates a virtual axis mapping. The custom string name (e.g., "Vertical") is mapped to a Unity Input Manager axis.
+
+- `public static float GetAxis(string virtualAxis)`  
+	Retrieves the value of a virtual axis (smoothed). Equivalent to `Input.GetAxis(string)`.
+
+- `public static float GetAxisRaw(string virtualAxis)`  
+	Retrieves the raw value of a virtual axis (no smoothing). Equivalent to `Input.GetAxisRaw(string)`.
+
+- `public static IEnumerable<string> GetVirtualKeyNames()`  
+	Returns an enumerable collection of all registered virtual key names.
+
+- `public static IEnumerable<string> GetVirtualAxisNames()`  
+	Returns an enumerable collection of all registered virtual axis names.
 
 ---
 
 ## Basic Usage
 
-### Setup
-- No explicit setup required; `InputManager` is static and ready to use.
-- Configure virtual keys and axes as needed at startup.
-
-### Code Examples
-
+### Getting Input
 ```csharp
 // Check if a virtual key is held down
 if (InputManager.GetKey("Jump")) { /* ... */ }
@@ -53,13 +73,19 @@ if (InputManager.GetKeyDown("Inventory")) { /* ... */ }
 
 // Get axis value (e.g., for movement)
 float vertical = InputManager.GetAxis("Vertical");
+```
 
+### Mouse Mode
+```csharp
 // Toggle mouse mode (show/hide cursor)
 InputManager.ToggleMouseMode();
 
 // Subscribe to mouse mode changes
 InputManager.OnToggleMouseMode += isVisible => { /* Update UI, etc. */ };
+```
 
+### Remapping Keys and Axes
+```csharp
 // Remap a virtual key
 InputManager.AddKey("Jump", KeyCode.Space);
 
