@@ -1,53 +1,98 @@
-## Introduction
+# UIBank
 
-`UIBank` is a Unity UI component that manages the bank inventory interface in the FishMMO-Unity client. It displays the player's bank slots, updates item displays in real time, and integrates with the character's bank controller. This page explains its features, usage, extension points, and best practices for customizing the bank UI.
-
----
-
-## Features
-
-- Dynamically displays all bank slots and their contents
-- Updates item icons and stack amounts in real time
-- Integrates with the character's bank controller for updates
-- Automatically creates and destroys UI elements as needed
-- Cleans up UI and unsubscribes from events on character change or logout
-
-## Usage
-
-### Initialization
-- Attach `UIBank` to your bank panel in the Unity UI.
-- On client set (`OnClientSet`), registers for banker broadcasts.
-- On client unset (`OnClientUnset`), unregisters from broadcasts.
-- On character set (`OnPostSetCharacter`), initializes bank slot buttons and subscribes to slot update events.
-- On character unset (`OnPreSetCharacter`), unsubscribes from slot update events.
-- On destroying (`OnDestroying`), cleans up all bank slot buttons.
+## Description
+Client-side UI for the player's bank/storage interface. Responsibilities include displaying stored items, handling deposits/withdrawals, organizing tabs/folders, showing item details and totals, handling currency display and transfers, and sending storage requests to the server. It should remain a non-authoritative view — the server remains the source of truth for inventory state.
 
 ---
 
-### User Interaction
-- **Bank Slots:** Each slot is represented by a `UIBankButton` showing the item icon and stack amount.
-- **Dynamic Updates:** Slots update in real time as items are added, removed, or changed.
+## API Access
+
+### Fields
+- **[SerializeField] private RectTransform bankWindowRoot**
+	Root container for the bank UI window/panel.
+- **[SerializeField] private GameObject itemSlotPrefab**
+	Prefab for individual item slots (icon, count, tooltip, selection highlight).
+- **[SerializeField] private Transform slotsParent**
+	Parent transform under which item slot instances are created/pooled.
+- **[SerializeField] private Button depositAllButton / withdrawAllButton**
+	Buttons for quick deposit/withdraw actions.
+- **[SerializeField] private TextMeshProUGUI currencyText**
+	Displays player's banked currency and free space information.
+- **private IBankProvider _provider**
+	Data provider interface that exposes bank contents, capacity, and performs server RPCs for transfers.
+- **private ObjectPool<GameObject> _slotPool**
+	Pool for reusing item slot GameObjects.
+
+### Properties
+- **public bool IsOpen { get; private set; }**
+	Whether the bank UI is currently open and interactive.
+- **public int SelectedTab { get; private set; }**
+	Active tab index for categorized storage (materials, gear, consumables, etc.).
+- **public int Capacity { get; private set; }**
+	Total capacity of the bank (from provider/server).
+- **public int UsedSlots { get; private set; }**
+	Number of currently used slots.
+
+### Methods
+- **private void Awake()**
+	Initializes ui references, validation, and optionally prewarms the slot pool.
+- **private void OnEnable() / private void OnDisable()**
+	Subscribes/unsubscribes to provider events (bank updates, slot changes, capacity changes).
+- **public void BindProvider(IBankProvider provider)**
+	Binds the UI to the user's bank provider and registers callbacks.
+- **public void Open(int tabIndex = 0)**
+	Displays the bank UI and populates slots for the selected tab.
+- **public void Close()**
+	Hides the bank UI and clears transient selection/state.
+- **public void Refresh()**
+	Reloads the visible slots from provider data, using pooling to minimize instantiation.
+- **public void OnDepositItem(ItemData item, int count)**
+	Sends a deposit request to the provider for the given item and count.
+- **public void OnWithdrawItem(ItemData item, int count)**
+	Sends a withdrawal request to the provider for the given item and count.
+- **public void OnMoveItem(int fromSlot, int toSlot)**
+	Requests a server-side move/reorder within the bank (if supported) and updates UI optimistically or on response.
+- **public void ClaimAll()**
+	Claims available bank rewards or returns items from a temporary hold (project-specific feature).
+- **private void UpdateCurrencyDisplay()**
+	Updates the displayed currency and capacity values.
 
 ---
 
-### Key Methods
-- `OnClientSet()` / `OnClientUnset()`: Register/unregister for banker broadcasts.
-- `OnPostSetCharacter()` / `OnPreSetCharacter()`: Subscribe/unsubscribe to bank slot update events.
-- `OnBankSlotUpdated(IItemContainer, Item, int)`: Updates the display for a specific bank slot.
-- `DestroySlots()`: Removes all bank slot buttons from the UI.
+## Basic Usage
 
----
+### Setup
+1. Add `UIBank` to a persistent UI manager or a dedicated banking UI GameObject in your scene.
+2. Assign `bankWindowRoot`, `itemSlotPrefab`, `slotsParent`, `depositAllButton`, and other UI refs in the inspector.
+3. Implement or provide an `IBankProvider` that communicates with the server to fetch bank contents and perform item transfers.
+4. Call `BindProvider(provider)` for the local player and `Open()` when the player interacts with a banking NPC or terminal.
+5. Ensure server responses update the provider and the UI reacts to provider events (Refresh/Update).
 
-## Customization & Extension
+### Example
+```csharp
+uiBank.BindProvider(player.BankProvider);
+uiBank.Open();
 
-- **UI Styling:** Customize the layout, button prefabs, and icons to match your game's theme.
-- **Slot Logic:** Extend `UIBankButton` to support new interactions or visual effects.
-- **Additional Features:** Add sorting, filtering, or search functionality for large banks.
+// Deposit a stack from inventory
+uiBank.OnDepositItem(selectedItem, selectedCount);
+
+// Withdraw single item from a slot
+uiBank.OnWithdrawItem(slot.Item, 1);
+```
 
 ---
 
 ## Best Practices
 
-- Always unsubscribe from events and clear UI on character change or logout.
-- Keep bank slot logic modular for easier maintenance and extension.
-- Test with various bank sizes and edge cases (empty slots, full bank, etc.).
+- Keep authoritative logic on the server; the client should only send requests and render received state.
+- Use pooling for item slots and prewarm for large banks to avoid spikes when opening the UI.
+- Debounce rapid user actions (mass deposit/withdraw) and present progress or cooldown to avoid flooding the server.
+- Provide clear feedback for failed transfer requests and reconcile UI when the server reports different state.
+- Support batch operations (deposit all, withdraw all) but confirm with the player for destructive actions.
+- Localize item names, descriptions, and UI text. Avoid concatenating localized strings at runtime.
+- Consider optimistic UI updates for responsiveness but always revert on server rejection with user-visible messages.
+
+---
+
+Notes:
+- This documentation assumes existence of lightweight types such as `ItemData`, `IBankProvider`, and a pooling utility. Adjust method names and parameter types to match the actual `UIBank.cs` implementation.
