@@ -1,6 +1,6 @@
 ## Introduction
 
-`UICharacterSelect` is a Unity UI component that manages the character selection screen in the FishMMO-Unity client. It displays a list of available characters, allows players to select, connect, create, or delete characters, and handles all related UI and network interactions. This tutorial explains its features, usage, extension points, and best practices for customizing the character selection workflow.
+`UICharacterSelect` is a Unity UI component that manages the character selection screen in the FishMMO-Unity client. It displays a list of available characters, allows players to select, connect, create, or delete characters, and handles all related UI and network interactions. This page explains its features, usage, extension points, and best practices for customizing the character selection workflow.
 
 ---
 

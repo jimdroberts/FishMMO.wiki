@@ -1,6 +1,6 @@
 ## Introduction
 
-`UICharacterControl` is a foundational Unity UI component in FishMMO-Unity that manages the association between UI elements and the player character. It provides a standardized way for UI controls to respond to character changes, ensuring that UI elements update, subscribe, or clean up as the character context changes. This tutorial explains its features, usage, extension points, and best practices for integrating and extending character-aware UI controls.
+`UICharacterControl` is a foundational Unity UI component in FishMMO-Unity that manages the association between UI elements and the player character. It provides a standardized way for UI controls to respond to character changes, ensuring that UI elements update, subscribe, or clean up as the character context changes. This page explains its features, usage, extension points, and best practices for integrating and extending character-aware UI controls.
 
 ---
 

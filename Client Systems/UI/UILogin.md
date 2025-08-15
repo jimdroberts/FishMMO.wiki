@@ -1,6 +1,6 @@
 ## Introduction
 
-`UILogin` is a Unity UI component that manages the login and registration process for the FishMMO-Unity client. It provides fields for username and password input, handles user authentication, account creation, and displays status or error messages. This tutorial explains its features, usage, extension points, and best practices for customizing the login workflow.
+`UILogin` is a Unity UI component that manages the login and registration process for the FishMMO-Unity client. It provides fields for username and password input, handles user authentication, account creation, and displays status or error messages. This page explains its features, usage, extension points, and best practices for customizing the login workflow.
 
 ---
 

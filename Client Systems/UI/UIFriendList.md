@@ -1,6 +1,6 @@
 ## Introduction
 
-`UIFriendList` is a Unity UI component that manages the player's friend list in the FishMMO-Unity client. It displays friends, updates their online status, and provides UI for adding and removing friends, integrating with the networked friend system. This tutorial explains its features, usage, extension points, and best practices for customizing the friend list UI.
+`UIFriendList` is a Unity UI component that manages the player's friend list in the FishMMO-Unity client. It displays friends, updates their online status, and provides UI for adding and removing friends, integrating with the networked friend system. This page explains its features, usage, extension points, and best practices for customizing the friend list UI.
 
 ---
 

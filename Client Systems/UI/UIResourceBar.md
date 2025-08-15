@@ -1,6 +1,6 @@
 ## Introduction
 
-`UIResourceBar` is an abstract Unity UI component in FishMMO-Unity for displaying character resources such as health, stamina, or mana. It provides a visual slider and text display for current and maximum resource values, and automatically updates in response to character attribute changes. This tutorial explains its features, usage, extension points, and best practices for integrating and customizing resource bars in your UI.
+`UIResourceBar` is an abstract Unity UI component in FishMMO-Unity for displaying character resources such as health, stamina, or mana. It provides a visual slider and text display for current and maximum resource values, and automatically updates in response to character attribute changes. This page explains its features, usage, extension points, and best practices for integrating and customizing resource bars in your UI.
 
 ---
 

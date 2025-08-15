@@ -1,6 +1,6 @@
 ## Introduction
 
-`UIOptions` is a Unity UI component that manages the options/settings panel in the FishMMO-Unity client. It loads, displays, and saves user-configurable settings using child `SettingOption` components, and integrates with the global configuration system. This tutorial explains its features, usage, extension points, and best practices for customizing the options workflow.
+`UIOptions` is a Unity UI component that manages the options/settings panel in the FishMMO-Unity client. It loads, displays, and saves user-configurable settings using child `SettingOption` components, and integrates with the global configuration system. This page explains its features, usage, extension points, and best practices for customizing the options workflow.
 
 ---
 

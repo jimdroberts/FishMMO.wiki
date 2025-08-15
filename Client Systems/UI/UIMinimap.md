@@ -1,6 +1,6 @@
 ## Introduction
 
-`UIMinimap` is a Unity UI component in FishMMO-Unity that manages the minimap display, including its dedicated camera and rendering settings. It follows the player character, provides a top-down view of the world, and ensures the minimap is always up-to-date and visually clear. This tutorial explains its features, usage, extension points, and best practices for integrating and customizing the minimap UI in your project.
+`UIMinimap` is a Unity UI component in FishMMO-Unity that manages the minimap display, including its dedicated camera and rendering settings. It follows the player character, provides a top-down view of the world, and ensures the minimap is always up-to-date and visually clear. This page explains its features, usage, extension points, and best practices for integrating and customizing the minimap UI in your project.
 
 ---
 

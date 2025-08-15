@@ -1,6 +1,6 @@
 ## Introduction
 
-`UIBuff` is a Unity UI component that manages the display and interaction of buffs in the FishMMO-Unity client. It dynamically creates, updates, and removes buff UI elements as the player's buffs change, and integrates with the character's buff controller. This tutorial explains its features, usage, extension points, and best practices for customizing the buff UI.
+`UIBuff` is a Unity UI component that manages the display and interaction of buffs in the FishMMO-Unity client. It dynamically creates, updates, and removes buff UI elements as the player's buffs change, and integrates with the character's buff controller. This page explains its features, usage, extension points, and best practices for customizing the buff UI.
 
 ---
 

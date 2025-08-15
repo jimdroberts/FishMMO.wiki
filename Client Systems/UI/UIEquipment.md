@@ -1,6 +1,6 @@
 ## Introduction
 
-`UIEquipment` is a Unity UI component that manages the display and interaction of player equipment and attributes in the FishMMO-Unity client. It dynamically creates, updates, and organizes equipment slots and attribute displays, and integrates with the character's equipment and attribute controllers. This tutorial explains its features, usage, extension points, and best practices for customizing the equipment UI.
+`UIEquipment` is a Unity UI component that manages the display and interaction of player equipment and attributes in the FishMMO-Unity client. It dynamically creates, updates, and organizes equipment slots and attribute displays, and integrates with the character's equipment and attribute controllers. This page explains its features, usage, extension points, and best practices for customizing the equipment UI.
 
 ---
 

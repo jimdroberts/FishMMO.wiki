@@ -1,6 +1,6 @@
 ## Introduction
 
-`UIMenu` is a simple Unity UI component in FishMMO-Unity that manages the main menu interface, providing options for accessing settings, quitting to the login screen, or exiting the game. It acts as a central hub for essential game actions and is typically accessed via an in-game menu button or hotkey. This tutorial explains its features, usage, extension points, and best practices for integrating and customizing the main menu UI in your project.
+`UIMenu` is a simple Unity UI component in FishMMO-Unity that manages the main menu interface, providing options for accessing settings, quitting to the login screen, or exiting the game. It acts as a central hub for essential game actions and is typically accessed via an in-game menu button or hotkey. This page explains its features, usage, extension points, and best practices for integrating and customizing the main menu UI in your project.
 
 ---
 

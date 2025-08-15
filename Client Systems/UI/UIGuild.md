@@ -1,6 +1,6 @@
 ## Introduction
 
-`UIGuild` is a Unity UI component that manages the player's guild interface in the FishMMO-Unity client. It displays guild information, member lists, and provides UI for guild management actions such as inviting, creating, and leaving a guild. This tutorial explains its features, usage, extension points, and best practices for customizing the guild UI.
+`UIGuild` is a Unity UI component that manages the player's guild interface in the FishMMO-Unity client. It displays guild information, member lists, and provides UI for guild management actions such as inviting, creating, and leaving a guild. This page explains its features, usage, extension points, and best practices for customizing the guild UI.
 
 ---
 

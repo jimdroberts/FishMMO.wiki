@@ -1,6 +1,6 @@
 ## Introduction
 
-`BaseCharacter` is the abstract base class for all networked character entities in FishMMO-Unity. It provides the core structure, properties, and methods for managing character state, behaviour registration, prefab/model instantiation, and network identity. This tutorial explains how to use and extend `BaseCharacter` for your own game logic.
+`BaseCharacter` is the abstract base class for all networked character entities in FishMMO-Unity. It provides the core structure, properties, and methods for managing character state, behaviour registration, prefab/model instantiation, and network identity. This page explains how to use and extend `BaseCharacter` for your own game logic.
 
 ---
 

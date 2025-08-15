@@ -1,6 +1,6 @@
 ## Introduction
 
-`CharacterInventorySystem` is a server-side component in FishMMO-Unity responsible for managing player inventory, equipment, and bank actions. It handles item removal, swapping, equipping, and unequipping, and ensures all changes are synchronized with the database and client. This tutorial explains its features, usage, extension points, and best practices for integrating and customizing inventory logic in your MMO server.
+`CharacterInventorySystem` is a server-side component in FishMMO-Unity responsible for managing player inventory, equipment, and bank actions. It handles item removal, swapping, equipping, and unequipping, and ensures all changes are synchronized with the database and client. This page explains its features, usage, extension points, and best practices for integrating and customizing inventory logic in your MMO server.
 
 ---
 

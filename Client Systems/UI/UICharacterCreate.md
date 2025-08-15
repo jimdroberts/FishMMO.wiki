@@ -1,6 +1,6 @@
 ## Introduction
 
-`UICharacterCreate` is a Unity UI component responsible for handling the character creation process in the FishMMO-Unity client. It manages the user interface for selecting a character's name, race, model, and spawn location, and coordinates the creation request with the server. This tutorial explains its features, usage, and best practices for extending or customizing the character creation workflow.
+`UICharacterCreate` is a Unity UI component responsible for handling the character creation process in the FishMMO-Unity client. It manages the user interface for selecting a character's name, race, model, and spawn location, and coordinates the creation request with the server. This page explains its features, usage, and best practices for extending or customizing the character creation workflow.
 
 ---
 

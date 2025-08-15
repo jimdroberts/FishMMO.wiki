@@ -1,6 +1,6 @@
 ## Introduction
 
-`UIAbilities` is a Unity UI component that manages the display and interaction of player abilities in the FishMMO-Unity client. It dynamically creates, updates, and organizes ability buttons for the player character, supporting multiple ability tabs and integration with the character's ability controller. This tutorial explains its features, usage, extension points, and best practices for customizing the abilities UI.
+`UIAbilities` is a Unity UI component that manages the display and interaction of player abilities in the FishMMO-Unity client. It dynamically creates, updates, and organizes ability buttons for the player character, supporting multiple ability tabs and integration with the character's ability controller. This page explains its features, usage, extension points, and best practices for customizing the abilities UI.
 
 ---
 

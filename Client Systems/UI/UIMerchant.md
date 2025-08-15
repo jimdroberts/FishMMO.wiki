@@ -1,6 +1,6 @@
 ## Introduction
 
-`UIMerchant` is a Unity UI component that manages the merchant/shop interface in the FishMMO-Unity client. It displays merchant tabs for items, abilities, and ability events, allows players to purchase from merchants, and integrates with the networked merchant system. This tutorial explains its features, usage, extension points, and best practices for customizing the merchant UI.
+`UIMerchant` is a Unity UI component that manages the merchant/shop interface in the FishMMO-Unity client. It displays merchant tabs for items, abilities, and ability events, allows players to purchase from merchants, and integrates with the networked merchant system. This page explains its features, usage, extension points, and best practices for customizing the merchant UI.
 
 ---
 

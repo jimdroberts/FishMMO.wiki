@@ -1,6 +1,6 @@
 ## Introduction
 
-`UIAbilityCraft` is a Unity UI component that manages the ability crafting interface in the FishMMO-Unity client. It allows players to combine base abilities and ability events to craft new abilities, handles UI interactions for selecting and clearing ability components, and coordinates crafting requests with the server. This tutorial explains its features, usage, extension points, and best practices for customizing the ability crafting workflow.
+`UIAbilityCraft` is a Unity UI component that manages the ability crafting interface in the FishMMO-Unity client. It allows players to combine base abilities and ability events to craft new abilities, handles UI interactions for selecting and clearing ability components, and coordinates crafting requests with the server. This page explains its features, usage, extension points, and best practices for customizing the ability crafting workflow.
 
 ---
 

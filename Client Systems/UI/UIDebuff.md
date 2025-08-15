@@ -1,6 +1,6 @@
 ## Introduction
 
-`UIDebuff` is a Unity UI component that manages the display and interaction of debuffs in the FishMMO-Unity client. It dynamically creates, updates, and removes debuff UI elements as the player's debuffs change, and integrates with the character's buff controller. This tutorial explains its features, usage, extension points, and best practices for customizing the debuff UI.
+`UIDebuff` is a Unity UI component that manages the display and interaction of debuffs in the FishMMO-Unity client. It dynamically creates, updates, and removes debuff UI elements as the player's debuffs change, and integrates with the character's buff controller. This page explains its features, usage, extension points, and best practices for customizing the debuff UI.
 
 ---
 

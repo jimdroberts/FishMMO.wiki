@@ -1,6 +1,6 @@
 ## Introduction
 
-`UIReferenceButton` is an advanced Unity UI button component used throughout FishMMO-Unity for inventory, equipment, bank, and ability slots. It extends Unity's `Button` class, providing built-in support for referencing game data, displaying icons and stack/cooldown info, and showing tooltips for items or abilities. This tutorial explains its features, usage, extension points, and best practices for integrating and customizing reference buttons in your UI.
+`UIReferenceButton` is an advanced Unity UI button component used throughout FishMMO-Unity for inventory, equipment, bank, and ability slots. It extends Unity's `Button` class, providing built-in support for referencing game data, displaying icons and stack/cooldown info, and showing tooltips for items or abilities. This page explains its features, usage, extension points, and best practices for integrating and customizing reference buttons in your UI.
 
 ---
 

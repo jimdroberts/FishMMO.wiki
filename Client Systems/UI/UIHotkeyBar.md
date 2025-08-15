@@ -1,6 +1,6 @@
 ## Introduction
 
-`UIHotkeyBar` is a Unity UI component that manages the player's hotkey bar in the FishMMO-Unity client. It displays hotkey slots, updates their contents in real time, and integrates with the character's inventory, equipment, and ability controllers. This tutorial explains its features, usage, extension points, and best practices for customizing the hotkey bar UI.
+`UIHotkeyBar` is a Unity UI component that manages the player's hotkey bar in the FishMMO-Unity client. It displays hotkey slots, updates their contents in real time, and integrates with the character's inventory, equipment, and ability controllers. This page explains its features, usage, extension points, and best practices for customizing the hotkey bar UI.
 
 ---
 

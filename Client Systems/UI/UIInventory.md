@@ -1,6 +1,6 @@
 ## Introduction
 
-`UIInventory` is a Unity UI component that manages the player's inventory interface in the FishMMO-Unity client. It displays inventory slots, updates item displays in real time, and integrates with the character's inventory controller. This tutorial explains its features, usage, extension points, and best practices for customizing the inventory UI.
+`UIInventory` is a Unity UI component that manages the player's inventory interface in the FishMMO-Unity client. It displays inventory slots, updates item displays in real time, and integrates with the character's inventory controller. This page explains its features, usage, extension points, and best practices for customizing the inventory UI.
 
 ---
 

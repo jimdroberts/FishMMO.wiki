@@ -1,6 +1,6 @@
 ## Introduction
 
-`UIParty` is a Unity UI component that manages the player's party interface in the FishMMO-Unity client. It displays party members, updates their status, and provides UI for party management actions such as inviting, creating, and leaving a party. This tutorial explains its features, usage, extension points, and best practices for customizing the party UI.
+`UIParty` is a Unity UI component that manages the player's party interface in the FishMMO-Unity client. It displays party members, updates their status, and provides UI for party management actions such as inviting, creating, and leaving a party. This page explains its features, usage, extension points, and best practices for customizing the party UI.
 
 ---
 
