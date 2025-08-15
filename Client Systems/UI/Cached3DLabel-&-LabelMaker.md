@@ -1,68 +1,73 @@
-## Introduction
+## Description
+Represents a single pooled 3D world-space label using TextMeshPro. Cached3DLabel is a small, self-contained component responsible for displaying text in world space (for example: floating damage numbers, names, or notifications). Labels can be cached and reused by the `LabelMaker` pool for performance.
 
-`Cached3DLabel` and `LabelMaker` work together in FishMMO-Unity to provide efficient, reusable 3D world-space labels (such as floating names, damage numbers, or notifications). They use pooling for performance and offer flexible display and caching options.
-
----
-
-## What is Cached3DLabel?
-
-- A MonoBehaviour representing a single 3D label in the world, using TextMeshPro for rendering.
-- Supports colored text, font size, world positioning, and timed/manual caching.
-- Can be reused via pooling for efficient label management.
+Located in: `Assets/Scripts/Client/UI/3DLabelMaker/Cached3DLabel.cs` (namespace `FishMMO.Client`). Implements `IReference`.
 
 ---
 
-## What is LabelMaker?
+## API Access
 
-- A singleton MonoBehaviour that manages a pool of `Cached3DLabel` instances.
-- Provides static methods to display, cache, and clear 3D labels.
-- Handles instantiation, reuse, and destruction of label objects for optimal performance.
+### Fields
+- **private bool manualCache**
 
----
+	*When true the label must be returned to the pool manually; otherwise the label will be automatically cached when its remaining time expires.*
 
-## Key Features
+- **private float remainingTime**
 
-- **Pooling**: Labels are reused from a pool, minimizing allocations and improving performance.
-- **Flexible Display**: Easily display labels with custom text, color, size, position, and duration.
-- **Timed/Manual Caching**: Labels can auto-cache after a set time or be manually cached for persistent use.
-- **Singleton Access**: `LabelMaker` is globally accessible for easy integration.
-- **Clear Cache**: Instantly clear all cached labels when needed (e.g., scene change).
+	*Remaining time (in seconds) before the label is automatically cached when not in manual cache mode.*
+
+- **public TextMeshPro TMP**
+
+	*Reference to the TextMeshPro component used to render the label text. Must be set on the prefab or assigned at runtime.*
+
+### Methods
+- **void Update()**
+
+	*Unity Update loop. Decrements `remainingTime` when not in manual-cache mode and calls `LabelMaker.Cache(this)` when time runs out.*
+
+- **void Initialize(string text, Vector3 position, Color color, float fontSize, float persistTime, bool manualCache)**
+
+	*Initializes the label text, color, font size, world position (adjusted by the text bounds height), persistence time, and caching mode. Activates the GameObject.*
+
+- **void SetPosition(Vector3 position)**
+
+	*Sets the world position of the label's transform.*
+
+- **void SetText(string text)**
+
+	*Updates the `TMP.text` if `TMP` is assigned.*
 
 ---
 
 ## Basic Usage
 
-### Displaying a 3D Label
-```csharp
-// Show a floating label for 2 seconds at a world position
-Cached3DLabel label = LabelMaker.Display3D(
-    "Hello World!",
-    new Vector3(0, 2, 0),
-    Color.yellow,
-    2.0f, // font size
-    2.0f, // persist time (seconds)
-    false // auto-cache after time
-);
-```
+### Setup
+1. Create or use the provided label prefab that contains a `Cached3DLabel` component and a `TextMeshPro` (assigned to the `TMP` field).
+2. Prefer using `LabelMaker` to display and manage label pooling (it dequeues, initializes and caches labels for you).
+3. If using the component directly, instantiate the prefab and call `Initialize(...)` with the desired parameters.
 
-### Manually Caching a Label
+### Example
 ```csharp
-// For labels you want to control manually
-Cached3DLabel label = LabelMaker.Display3D("Persistent", pos, Color.white, 2f, 0f, true);
-// ... later ...
-LabelMaker.Cache(label);
-```
+// Preferred: use LabelMaker which handles pooling for you
+Cached3DLabel label = LabelMaker.Display3D("+100", worldPosition, Color.yellow, 2f, 1.0f, false);
 
-### Clearing All Labels
-```csharp
-LabelMaker.Clear();
+// Direct usage (manual lifecycle)
+var go = Instantiate(labelPrefab3D); // prefab with Cached3DLabel + TMP
+var labelComp = go.GetComponent<Cached3DLabel>();
+labelComp.Initialize("Hello", worldPosition, Color.white, 1.5f, 0.75f, false);
+
+// To keep a label persistent (manually cached):
+labelComp.Initialize("Persistent", worldPosition, Color.white, 2f, 0f, true);
+// later when done: LabelMaker.Cache(labelComp);
 ```
 
 ---
 
 ## Best Practices
 
-- Use pooling for all frequently created/destroyed labels (damage, names, etc.).
-- Use manual caching for persistent labels (e.g., player names) and timed caching for temporary effects.
-- Adjust font size and color for readability in your scene.
-- Clear the label pool on scene changes to avoid leaks.
+- Use `LabelMaker.Display3D(...)` whenever possible to benefit from pooling and avoid runtime allocations.
+- Ensure the `TMP` field is assigned on the prefab to avoid null checks at runtime.
+- Use `manualCache = true` only for persistent labels you plan to keep and return explicitly with `LabelMaker.Cache(...)`.
+- Keep `persistTime` reasonably small for transient effects (damage numbers, status messages) to limit active object counts.
+- If moving the label each frame, call `SetPosition(...)` instead of repeatedly re-initializing.
+
