@@ -11,18 +11,29 @@ Client-side UI for the player's bank/storage interface. Responsibilities include
 - **[SerializeField] private RectTransform bankWindowRoot**
 
 	Root container for the bank UI window/panel.
+
 - **[SerializeField] private GameObject itemSlotPrefab**
 
 	Prefab for individual item slots (icon, count, tooltip, selection highlight).
+
 - **[SerializeField] private Transform slotsParent**
+
 	Parent transform under which item slot instances are created/pooled.
+
 - **[SerializeField] private Button depositAllButton / withdrawAllButton**
+
 	Buttons for quick deposit/withdraw actions.
+
 - **[SerializeField] private TextMeshProUGUI currencyText**
+
 	Displays player's banked currency and free space information.
+
 - **private IBankProvider _provider**
+
 	Data provider interface that exposes bank contents, capacity, and performs server RPCs for transfers.
+
 - **private ObjectPool<GameObject> _slotPool**
+
 	Pool for reusing item slot GameObjects.
 
 ### Properties
